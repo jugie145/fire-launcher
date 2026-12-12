@@ -1,0 +1,2459 @@
+{
+ "updated": "2026-12-12T10:59:33Z",
+ "status": {
+  "netflix_links": "28 von 36 ",
+  "tmdb": "ok (netflix 36, prime 36, wow 36, disney 36, kino 18)",
+  "youtube": "ok (12 Videos)",
+  "twitch": "ok (10 Streams)",
+  "kanaele": "ok (12 von 12)",
+  "sport": "ok (12 Spiele)",
+  "suche": "ok (3984 Titel, 646 mit Netflix-Nummer, neu) Fehler: TimeoutError",
+  "hsv": "ok (4 Spiele)"
+ },
+ "netflix": {
+  "label": "Netflix",
+  "source": "Daten: TMDB · JustWatch",
+  "items": [
+   {
+    "title": "Die Tagebücher der Apothekerin",
+    "meta": "2023  ·  Serie  ·  Animation, Mystery  ·  ★ 8,7",
+    "desc": "Maomao führte ein friedliches Leben, bis sie eines Tages entführt und als niedere Dienerin an den Kaiserhof verkauft wird. Die junge Apothekerin ist jedoch keine Persönlichkeit, die für ein willfähriges Leben unter Hoheiten bestimmt ist. Als ein Kronprinz nach dem anderen einer mysteriösen Krankheit zum Opfer fällt, schreitet sie unauffällig ein, um ein potentes Heilmittel für ihre Gesundung herzustellen. Trotz ihrer Vorsicht bemerkt der höhergestellte Hofdiener Jinshi ihre Affinität für Heilkräuter und verlangt fortan bei medizinischen Problemen des Hofes nach ihrer Expertise – dadurch verstrickt sie sich unweigerlich in die Intrigen am Kaiserhof.",
+    "label": "Neue Folgen bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/6Ph6TDAUYPTYMXp7PhpIrcWxstn.jpg",
+    "trailer": "https://www.youtube.com/watch?v=75qbRCsq87Y",
+    "tmdb": "tv/220542",
+    "link": "https://www.netflix.com/title/81712068"
+   },
+   {
+    "title": "Spider-Man: Brand New Day",
+    "meta": "2026  ·  Film  ·  Science Fiction, Action  ·  ★ 8,4",
+    "desc": "Vier Jahre sind seit den Ereignissen von „No Way Home“ vergangen. Peter ist nun erwachsen und lebt für sich allein, nachdem er sich freiwillig aus dem Leben und den Erinnerungen derer, die er liebt, ausgelöscht hat. Er bekämpft Verbrechen in einem New York, das ihn und seinen Namen nicht mehr kennt, und widmet sich ganz dem Schutz seiner Stadt: Spider-Man in Vollzeit. Doch mit den steigenden Anforderungen löst der Druck eine überraschende körperliche Veränderung aus, die seine Existenz bedroht – gerade als eine seltsame neue Art von Verbrechen eine der mächtigsten Bedrohungen hervorbringt, denen er je gegenüberstand.",
+    "label": "Neue Filme bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/h2R2dPbIyjxXorGL6V8Mau01hJy.jpg",
+    "trailer": "https://www.youtube.com/watch?v=6S1CDWZfuM0",
+    "tmdb": "movie/969681",
+    "link": "https://www.netflix.com/title/82647423"
+   },
+   {
+    "title": "Dune: Part Two",
+    "meta": "2024  ·  Film  ·  Science Fiction, Abenteuer  ·  ★ 8,1",
+    "desc": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/zYLP7Uiqz6XqoiQLAu4XQ6DRUMz.jpg",
+    "trailer": "",
+    "tmdb": "movie/693134",
+    "link": "https://www.netflix.com/title/81602836"
+   },
+   {
+    "title": "Law & Order: Special Victims Unit",
+    "meta": "1999  ·  Serie  ·  Krimi, Drama  ·  ★ 8,0",
+    "desc": "Bei Polizei und Staatsanwaltschaft gelten Sexualverbrechen als besonders abscheulich. In New York City gehören die engagierten Detectives, die in diesen brutalen Fällen ermitteln, zur Sondereinheit für Sexualdelikte. Dies sind ihre Geschichten. Innerhalb der New Yorker Polizei gibt es eine Sondereinheit, die Special Victims Unit. Die Fälle, die das SVU untersucht, beschränken sich ausschließlich auf Sexualdelikte und Verbrechen an Kindern",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+    "trailer": "",
+    "tmdb": "tv/2734",
+    "link": "https://www.netflix.com/title/70140403"
+   },
+   {
+    "title": "Swapped – Getauscht",
+    "meta": "2026  ·  Film  ·  Abenteuer, Animation  ·  ★ 8,8",
+    "desc": "Ein winziger Waldbewohner und ein majestätischer Vogel tauschen plötzlich die Körper und müssen gemeinsam das wildeste Abenteuer ihres Lebens überstehen.",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/zMwhWailP1WY7sb6AoE6b8ugoy.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/4yhSZS01r0hrGI9guzKjhmXKUgB.jpg",
+    "trailer": "",
+    "tmdb": "movie/1007757",
+    "link": "https://www.netflix.com/title/81749852"
+   },
+   {
+    "title": "Teach You a Lesson",
+    "meta": "2026  ·  Serie  ·  Action & Adventure, Drama  ·  ★ 9,3",
+    "desc": "Wenn in Schulen jeglicher Respekt verloren geht, ist es Zeit für unkonventionelle Inspektor*innen – und strikte, direkte Lektionen, die in keinem Lehrbuch zu finden sind.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/sGitHICLzIQQBiwE67lZLy6W67u.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/9HLoBoEuJawLH8ZBfpdYNcXral8.jpg",
+    "trailer": "",
+    "tmdb": "tv/276161",
+    "link": "https://www.netflix.com/title/81947300"
+   },
+   {
+    "title": "Der Herr der Ringe - Die zwei Türme",
+    "meta": "2002  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 8,4",
+    "desc": "Der Weg der Gefährten hat sich geteilt. Ringträger Frodo und sein treuer Begleiter Sam treffen in den Bergen von Emyn Muil auf Gollum, dem einst Bilbo Beutlin den Einen Ring wegnahm. Gollums Versuch, den mächtigen Ring von Frodo zu stehlen, misslingt, doch die Hobbits bringen es nicht übers Herz, die Kreatur zu töten. Stattdessen soll Gollum die beiden nach Mordor an die Pforten von Barad-Dûr, Saurons Festung, führen, wo Frodo den Ring vernichten will. Währenddessen folgen Aragorn, Elben-Bogenschütze Legolas und Zwerg Gimli den Spuren der von Orks verschleppten Hobbits. Im Menschenkönigreich Rohan ersuchen sie Unterstützung. Doch König Theoden steht unter einem tödlichen Bann Saurons. Erst als Gandalf als wiedergeborener weißer Zauberer zurückkehrt, wendet sich das Blatt. Er befreit Theoden von dem Fluch und bringt die Menschen von Rohan hinter sich. Unterdessen rückt Saurons Verbündeter Saruman mit einer 10.000 Mann starken Armee von Uruk-hais in RIchtung der Menschenstadt vor...",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/tgBCeAjPwXeUaf8LsRL0LzBIcdR.jpg",
+    "trailer": "",
+    "tmdb": "movie/121",
+    "link": "https://www.netflix.com/title/60004483"
+   },
+   {
+    "title": "Percy Jackson: Die Serie",
+    "meta": "2023  ·  Serie  ·  Action & Adventure, Sci-Fi & Fantasy  ·  ★ 7,3",
+    "desc": "Percy Jackson befindet sich auf einer gefährlichen Suche. Er muss vor Monstern fliehen, Götter überlisten und quer durch Amerika reisen, um Zeus' Herrscherblitz zurückzubringen und einen Krieg zu verhindern. Mit der Hilfe seiner Freunde Annabeth und Grover kommt Percy auf seiner Reise den Antworten näher, um zu verstehen wie er in eine Welt passt, in der er sich fehl am Platz fühlt, und wozu er bestimmt ist.",
+    "label": "Neue Folgen bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5Ldw6Gwprw6JPNKPSIUggWXg9l2.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ANI52GvNvQE",
+    "tmdb": "tv/103540"
+   },
+   {
+    "title": "Scene",
+    "meta": "2026  ·  Film  ·  Komödie, Thriller  ·  ★ 7,6",
+    "desc": "",
+    "label": "Neue Filme bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+    "trailer": "https://www.youtube.com/watch?v=1Zydh3CSMYA",
+    "tmdb": "movie/1402181"
+   },
+   {
+    "title": "Dune",
+    "meta": "2021  ·  Film  ·  Science Fiction, Abenteuer  ·  ★ 7,8",
+    "desc": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/34Hr4bEzF30jd6sEvI4HihEUEI8.jpg",
+    "trailer": "",
+    "tmdb": "movie/438631"
+   },
+   {
+    "title": "Stranger Things",
+    "meta": "2016  ·  Serie  ·  Action & Adventure, Mystery  ·  ★ 8,5",
+    "desc": "Nach dem Verschwinden eines Jungen treten in einer Kleinstadt geheime Regierungsexperimente, übernatürliche Kräfte und ein merkwürdiges kleines Mädchen zutage.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+    "trailer": "",
+    "tmdb": "tv/66732",
+    "link": "https://www.netflix.com/title/80057281"
+   },
+   {
+    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "meta": "2025  ·  Film  ·  Animation, Action  ·  ★ 8,8",
+    "desc": "Während die Mitglieder des Dämonentöter-Korps und die Hashira in Vorbereitung auf den bevorstehenden Kampf gegen die Dämonen ein gemeinsames Krafttrainingsprogramm, das Hashira-Training, absolvieren, taucht Muzan Kibutsuji in der Ubuyashiki-Villa auf. Da der Leiter des Dämonenkorps in Gefahr ist, eilen Tanjiro und die Hashira zum Hauptquartier, werden aber von Muzan Kibutsuji in einen tiefen Abstieg in einen mysteriösen Raum gestürzt. Das Ziel, in das Tanjiro und das Dämonentöter-Korps gestürzt sind, ist die Festung der Dämonen - die Unendlichkeitsburg. Und so ist das Schlachtfeld für die finale Schlacht zwischen dem Dämonentöterkorps und den Dämonen bereitet.",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/cqlahADJmDdqQvLAPuEYD6EKPAN.jpg",
+    "trailer": "",
+    "tmdb": "movie/1311031"
+   },
+   {
+    "title": "Breaking Bad",
+    "meta": "2008  ·  Serie  ·  Drama, Krimi  ·  ★ 9,0",
+    "desc": "Ein krebskranker Chemielehrer tut sich mit einem ehemaligen Schüler zusammen, um die Zukunft seiner Familie durch die Herstellung und den Verkauf von Meth zu sichern.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+    "trailer": "",
+    "tmdb": "tv/1396",
+    "link": "https://www.netflix.com/title/70143836"
+   },
+   {
+    "title": "Blood & Sinners",
+    "meta": "2025  ·  Film  ·  Horror, Action  ·  ★ 7,5",
+    "desc": "Beim Versuch, ihr von Problemen geplagtes Leben hinter sich zu lassen, kehren Zwillingsbrüder in ihre Heimatstadt zurück, um dort einen Neuanfang zu wagen. Doch schon bald müssen sie feststellen, dass bei ihrer Rückkehr ein noch größeres Übel auf sie wartet.",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/prlk4Qnuw2cGyc7Plsoqq1ldPsZ.jpg",
+    "trailer": "",
+    "tmdb": "movie/1233413"
+   },
+   {
+    "title": "Blue Eye Samurai",
+    "meta": "2023  ·  Serie  ·  Action & Adventure, Animation  ·  ★ 8,5",
+    "desc": "Eine junge Kriegerin will sich an jenen rächen, die sie im Japan der Edo-Zeit zur Ausgestoßenen machten, und schreckt dabei auch vor Blutvergießen nicht zurück.",
+    "label": "Neue Folgen bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/oCMZpwLBcb3dnRuzEKWNWrw1tHz.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/zTke2uXJBCeBmXFM3DKh0KgK9ee.jpg",
+    "trailer": "https://www.youtube.com/watch?v=3ciOn_4XFfE",
+    "tmdb": "tv/225180",
+    "link": "https://www.netflix.com/title/81144203"
+   },
+   {
+    "title": "The Gallerist",
+    "meta": "2026  ·  Film  ·  Komödie, Drama  ·  ★ 6,2",
+    "desc": "Vor der Kulisse des glitzernden Exzesses der Art Basel Miami schmiedet eine verzweifelte Galeristin einen Plan: Sie will eine Leiche – die dort zufällig gelandet ist – als Herzstück ihrer Debütausstellung ausgeben. Als eine Skulptur mit dem Titel „Der Entmanner“ viral geht, wird die legendäre Händlerin Marianne Gorman darauf aufmerksam.",
+    "label": "Neue Filme bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5ZzM4J1iMLTKV3yLNs3UJUYBC6K.jpg",
+    "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA",
+    "tmdb": "movie/1379537",
+    "link": "https://www.netflix.com/title/82004845"
+   },
+   {
+    "title": "Chihiros Reise ins Zauberland",
+    "meta": "2001  ·  Film  ·  Animation, Familie  ·  ★ 8,5",
+    "desc": "Als die kleine Chihiro mit ihren Eltern während eines Ausflugs einen dunklen Tunnel durchquert, ahnt sie noch nicht, was sie auf der anderen Seite erwarten wird. Denn dort liegt eine für Menschen normalerweise unsichtbare Stadt der Geister. Zu allem Übel muss Chihiro dann auch noch feststellen, dass sich ihre Eltern in Schweine verwandelt haben und sie selbst plötzlich unsichtbar zu werden scheint...",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wWNLsGvKqhi6cNWul0uvhqbQ4kl.jpg",
+    "trailer": "",
+    "tmdb": "movie/129",
+    "link": "https://www.netflix.com/title/60023642"
+   },
+   {
+    "title": "The Walking Dead",
+    "meta": "2010  ·  Serie  ·  Action & Adventure, Drama  ·  ★ 8,1",
+    "desc": "Nach einer weltweiten Zombie-Apokalypse sucht eine Gruppe Überlebender, unter Führung des Sheriffs Rick Grimes, nach einer dauerhaften und vor allem sicheren Bleibe. Dabei stellen die fast überall präsenten Untoten eine permanent vorhandene Bedrohung dar, die jederzeit ohne Vorwarnung zuschlagen kann.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7J5sJONPZuyNH9SuLYi4XvVUujk.jpg",
+    "trailer": "",
+    "tmdb": "tv/1402",
+    "link": "https://www.netflix.com/title/70177057"
+   },
+   {
+    "title": "Der Herr der Ringe - Die Rückkehr des Königs",
+    "meta": "2003  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 8,5",
+    "desc": "Saurons Heer will Minas Tirith angreifen, die in Felsen errichtete Hauptstadt von Gondor. Angesichts der Bedrohlichkeit des feindlichen Heeres wiegt es umso schwerer, dass Gondors König fehlt und nur der schwächliche Truchsess Denethor über das einst mächtige Königreich wacht. Wird Aragorn die Kraft aufbringen, jene Aufgabe zu übernehmen, für die sein Schicksal ihn bestimmt hat? Während Gandalf verzweifelt versucht, die mutlosen Kämpfer von Gondor zu motivieren, sammelt Théoden die Krieger von Rohan, um am Kampf teilzunehmen. Aber obwohl sie tapfer und leidenschaftlich Widerstand leisten, haben die Streitkräfte der Menschen dem überwältigenden Ansturm der feindlichen Legionen gegen das Königreich kaum etwas entgegenzusetzen. Jeder Sieg fordert große Opfer. Trotz der starken Verluste stellen sich die Gefährten der größten Schlacht ihres Lebens - vereint durch ein einziges Ziel: Sauron muss so lange abgelenkt werden, bis Frodo den Ring vernichtet hat...",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uFjlP9U9UOZAzGB25HUtmlEpXbc.jpg",
+    "trailer": "",
+    "tmdb": "movie/122"
+   },
+   {
+    "title": "The Chosen",
+    "meta": "2019  ·  Serie  ·  Action & Adventure, Familie  ·  ★ 8,9",
+    "desc": "Das Leben des Christus gesehen durch die Augen derer, die ihn kannten.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+    "trailer": "",
+    "tmdb": "tv/85077"
+   },
+   {
+    "title": "Drachenzähmen leicht gemacht 2",
+    "meta": "2014  ·  Film  ·  Fantasy, Action  ·  ★ 7,7",
+    "desc": "Nachdem die Wikinger der Insel Berk lange Zeit Jagd auf die Drachen gemacht haben, hat sich einiges geändert: Menschen und Drachen haben sich angefreundet und das Drachenreiten ist ein beliebter Sport geworden. Nur Hicks, der den Wandel in Gang gebracht hat, erkundet mit seinem Drachen Ohnezahn lieber die Gegend. Eines Tages entdecken beide eine geheimnisvolle Eishöhle mit vielen neuen Drachenarten. Bald liegt es an ihnen, einen neuen Krieg zwischen Drachen und Menschen zu verhindern.",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vVGTrxtE7LpmsWr3dUHVMZXrBXX.jpg",
+    "trailer": "",
+    "tmdb": "movie/82702",
+    "link": "https://www.netflix.com/title/70298991"
+   },
+   {
+    "title": "Will Trent",
+    "meta": "2023  ·  Serie  ·  Krimi, Drama  ·  ★ 7,3",
+    "desc": "Will Trent, Special Agent des Georgia Bureau of Investigation (GBI), wurde unmittelbar nach seiner Geburt ausgesetzt und ist unter harten Umständen in Atlantas überfordertem Pflegesystem großgeworden. Jetzt ist Will Trent fest entschlossen, seine einzigartigen Fähigkeiten einzusetzen, um dafür zu sorgen, dass niemand so wie er im Stich gelassen wird – und er hat die höchste Aufklärungsrate im GBI.",
+    "label": "Neue Folgen bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vg8jFtWFbmpHmZjpfAwhQsKw0T0.jpg",
+    "trailer": "",
+    "tmdb": "tv/208569",
+    "link": "https://www.netflix.com/title/81674514"
+   },
+   {
+    "title": "Steps – Die Stiefschwestern",
+    "meta": "2026  ·  Film  ·  Animation, Familie  ·  ★ 7,4",
+    "desc": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu machen und das Land zu retten, muss Lilith sich ausgerechnet mit Cinderella zusammentun.",
+    "label": "Neue Filme bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/mfQlzKlMxh8hv0ypDeVCL7fWnST.jpg",
+    "trailer": "",
+    "tmdb": "movie/1595124",
+    "link": "https://www.netflix.com/title/81212809"
+   },
+   {
+    "title": "Der Herr der Ringe - Die Gefährten",
+    "meta": "2001  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 8,5",
+    "desc": "Dem Hobbit Bilbo Beutlin fällt zufällig ein machtvoller Ring in die kleinen Hände. Dieses Schmuckstück erlaubte es dem finsteren Herrscher Sauron einst, die Welt zu unterjochen. Der Ring schien über Jahrhunderte verloren, bis Bilbo ihn an sich nahm und seinen „Schatz“ sechzig Jahre lang bewahrte. An seinem 111. Geburtstag gibt er ihn schweren Herzens an seinen Neffen Frodo weiter und verlässt seine Heimat Mittelerde. Für den jungen Hobbit Frodo wird der Ring jedoch zur schweren Bürde. Der böse Geist Saurons, der in dem „Einen“ gefangen ist, wird immer stärker. Frodo bleibt nur eine Möglichkeit: Er muss ihn vernichten. Allerdings ist das nicht gerade einfach. Nur in den ewigen Feuern des Schicksalsberges im Lande Mordor, wo der Ring geschmiedet wurde, kann er auch vernichtet werden. Doch bis dahin muss Frodo an der Seite des Zauberers Gandalf und seiner Gefährten durch Feindesland ziehen, immer verfolgt von Saurons Lakaien …",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/k6lw7hhaMDzJ170bfZfBbnipxcW.jpg",
+    "trailer": "",
+    "tmdb": "movie/120",
+    "link": "https://www.netflix.com/title/60004480"
+   },
+   {
+    "title": "The Rookie",
+    "meta": "2018  ·  Serie  ·  Krimi, Drama  ·  ★ 8,5",
+    "desc": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+    "trailer": "",
+    "tmdb": "tv/79744",
+    "link": "https://www.netflix.com/title/81666165"
+   },
+   {
+    "title": "Dilwale Dulhania Le Jayenge - Wer zuerst kommt, kriegt die Braut",
+    "meta": "1995  ·  Film  ·  Komödie, Drama  ·  ★ 8,5",
+    "desc": "Eine Europareise mit romantischen Folgen: Auf seiner Interrailtour begegnet Raj Simran, einem Mädchen aus gutem Hause. Seinen Annäherungsversuchen geht sie zunächst erfolgreich aus dem Weg, denn immerhin ist Simran bereits einem Anderen versprochen. Doch in der Schweiz, auf fahrenden Zügen und duftenden Almwiesen, erliegt sie seinem Charme, und bald ist klar: Sie gehören zusammen. Nur Simrans Familie stellt sich ihrem Glück entgegen. \"Dilwale Dulhania Le Jayenge\" markiert die Geburtsstunde des Leinwandtraumpaars Shah Rukh Khan und Kajol und gilt unumstritten als Meilenstein indischer Film- und Kulturgeschichte. Neben des ausgeprägt zelebrierten Schweiz-Mythos kommen hier alle wichtigen Grundzutaten soliden Bollywoodkinos zusammen und machen den Film zu einer der erfolgreichsten indischen Produktionen aller Zeiten, die selbst heute noch in den Kinos Indiens zu sehen ist.",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/7VDLEHli74eLsYLNcq9djn1Gw76.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/mZTE5SrxAEhgeM3sWLXNhRTjiGc.jpg",
+    "trailer": "",
+    "tmdb": "movie/19404",
+    "link": "https://www.netflix.com/title/60036747"
+   },
+   {
+    "title": "Frieren - Nach dem Ende der Reise",
+    "meta": "2023  ·  Serie  ·  Animation, Action & Adventure  ·  ★ 8,8",
+    "desc": "Nach einer zehnjährigen Odyssee gelingt es der Elfenmagierin Frieren zusammen mit Himmels Heldengruppe, den Dämonenkönig zu stürzen und dem Land Frieden zu schenken. Als Elfe mit langer Lebensdauer, streift sie weiter durch die Lande, doch als sie nach 50 Jahren ihren ehemaligen Kameraden einen Besuch abstattet, sind ihre Gesichter von tiefen Furchen gezeichnet. Kurz später wird Frieren Zeugin von Himmels Ableben, was für sie Schmerz und tiefes Bedauern mit sich bringt – Bedauern darüber, nicht genug Zeit mit ihnen verbracht zu haben. Mit dieser Reue im Herzen begibt sie sich auf eine Reise, um verschiedenste Menschen kennenzulernen und mit ihnen neue Abenteuer zu teilen.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/k1YVj5fGW1oKjZ19oy0PcphKXlj.jpg",
+    "trailer": "",
+    "tmdb": "tv/209867",
+    "link": "https://www.netflix.com/title/81726714"
+   },
+   {
+    "title": "Sonic the Hedgehog 3",
+    "meta": "2024  ·  Film  ·  Action, Science Fiction  ·  ★ 7,6",
+    "desc": "Sonic, Knuckles und Tails treffen auf einen neuen und überaus mächtigen Gegner: Shadow, ein mysteriöser Bösewicht, der über enorme, schier unvorstellbare Kräfte verfügt. Da ihre Fähigkeiten in jeder Hinsicht unterlegen sind, muss Team Sonic eine unerwartete Verbindung eingehen, um Shadow aufzuhalten und die Erde zu beschützen.",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/xJ3HsAycvBJ3Yp9yEnAMCLctniE.jpg",
+    "trailer": "",
+    "tmdb": "movie/939243",
+    "link": "https://www.netflix.com/title/81902147"
+   },
+   {
+    "title": "LEGO Ninjago: Aufstieg der Drachen",
+    "meta": "2023  ·  Serie  ·  Animation, Action & Adventure  ·  ★ 8,1",
+    "desc": "Um Drachen vor Bösewichten zu retten, die ihre Lebenskraft rauben wollen, setzen zwei Jugendliche aus verschiedenen Welten ihre neu entdeckten Ninja-Kräfte ein.",
+    "label": "Neue Folgen bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/4vubgrPvqDKNFP1kNvHpd3do9hd.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/6EFYy5JAwYeQx3t5vj1XuibjQlS.jpg",
+    "trailer": "",
+    "tmdb": "tv/212989",
+    "link": "https://www.netflix.com/title/81519765"
+   },
+   {
+    "title": "Permafrost",
+    "meta": "2026  ·  Film  ·  Action, Komödie  ·  ★ 6,7",
+    "desc": "Als sich zwei zunächst unabhängig voneinander geführte Ermittlungen zunehmend überschneiden, müssen Marcus Tell und Ann Wilding widerwillig zusammenarbeiten. Ihre unterschiedlichen Herangehensweisen sorgen dabei immer wieder für Spannungen. Dennoch folgen die beiden Polizisten gemeinsam einer Reihe von Hinweisen, die sie auf die Spur eines Komplotts gegen das Nobelbankett führen. Ihnen bleibt nur wenig Zeit, um den Anschlag zu verhindern.",
+    "label": "Neue Filme bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+    "trailer": "",
+    "tmdb": "movie/1625106",
+    "link": "https://www.netflix.com/title/81907559"
+   },
+   {
+    "title": "Fight Club",
+    "meta": "1999  ·  Film  ·  Drama, Thriller  ·  ★ 8,4",
+    "desc": "Ein Yuppie findet beim charismatischen Tyler Durden Unterschlupf, nachdem seine Wohnung in die Luft gejagt wird. Ein Gerangel zwischen den beiden entwickelt sich zu einer Schlägerei, die mit der Erkenntnis endet, dass man sich nach einer ordentlichen Portion Prügel einfach besser fühlt. Der \"Fight Club\" ist geboren. Immer mehr Männer versammeln sich, um sich zu schlagen - und gestärkt in den Alltag zu gehen. Wie ein Virus greift das Konzept um sich, doch für Tyler ist der Kampfverein nur die erste Stufe, um die USA in die Knie zu zwingen.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5sLBZtBzmL9Xd5MdGyqymgM9kPY.jpg",
+    "trailer": "",
+    "tmdb": "movie/550",
+    "link": "https://www.netflix.com/title/26004747"
+   },
+   {
+    "title": "सीआईडी",
+    "meta": "1998  ·  Serie  ·  Action & Adventure, Krimi  ·  ★ 5,4",
+    "desc": "",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+    "trailer": "",
+    "tmdb": "tv/15226"
+   },
+   {
+    "title": "Die letzten Glühwürmchen",
+    "meta": "1988  ·  Film  ·  Animation, Drama  ·  ★ 8,4",
+    "desc": "Japan, 1945. Das Land steht kurz vor der Kapitulation. Täglich werfen amerikanische Flieger Bomben vom Himmel und setzen ganze Landstriche in Brand. Im Inferno eines solchen Angriffs verlieren der vierzehnjährige Seita und die vierjährige Setsuko ihre Mutter. Ohne den Vater, der bei der Marine ist und von dem sie seit Langem nichts mehr gehört haben, sind die Kinder plötzlich auf sich alleine gestellt. Ihrer Tante, bei der sie zunächst unterkommen, sind die zusätzlichen hungrigen Mäuler in der herrschenden Hungersnot alles andere als willkommen. So ziehen die Geschwister in einen verlassenen Bunker und versuchen dort, auf eigene Faust zu überleben. Allem Leid zum Trotz setzt Seita alles daran, seiner kleinen Schwester eine möglichst unbeschwerte Kindheit zu bieten und tatsächlich verbringen die zwei einige glückliche Wochen. Doch die furchtbare Realität des unerbittlichen Krieges holt die beiden bald ein …",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/aHaqZpOL7UyVu0nKqp3SMz0o2E1.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/kyDMWzQ28LvGh165vx1tyhZ7v4G.jpg",
+    "trailer": "",
+    "tmdb": "movie/12477",
+    "link": "https://www.netflix.com/title/557010"
+   },
+   {
+    "title": "Godzilla Minus One",
+    "meta": "2023  ·  Film  ·  Science Fiction, Horror  ·  ★ 7,6",
+    "desc": "Japan, 1945: Kurz nach dem Ende des Zweiten Weltkriegs täuscht der Kamikaze-Pilot Koichi Shishima technische Probleme bei seinem Flugzeug vor und landet auf der Insel Odo. Hier begegnet er zum ersten Mal der Riesenechse Godzilla, die die gesamte Insel dem Erdboden gleichmacht. Zwei Jahre später: Shishima ist inzwischen nach Tokio zurückgekehrt, wo er Frau und Kind hat. Zur gleichen Zeit machen Berichte die Runde, dass der durch Atomtests im Bikini-Atoll mutierte Godzilla mehrere US-Kriegsschiffe zerstört hat und sich bereits auf dem Weg nach Japan befindet. Godzilla sorgt nun dafür, dass das Land an einen neuen Tiefpunkt gelangt. Minus 1...",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qLDYv9VSHEL7Jvo248bM2wXhR6p.jpg",
+    "trailer": "",
+    "tmdb": "movie/940721",
+    "link": "https://www.netflix.com/title/81767635"
+   },
+   {
+    "title": "The Body",
+    "meta": "2026  ·  Serie  ·  Mystery, Drama  ·  ★ 8,0",
+    "desc": "In der Halloweennacht löst ein aus dem Ruder gelaufenes Aufnahmeritual bei einer Mädchen-Tanztruppe katholische Schuldgefühle, unheilige Begierden und geisterhafte Visionen aus.",
+    "label": "Neue Folgen bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+    "trailer": "",
+    "tmdb": "tv/291507",
+    "link": "https://www.netflix.com/title/81983578"
+   },
+   {
+    "title": "Guarding Stars",
+    "meta": "2026  ·  Film  ·  Liebesfilm, Komödie  ·  ★ 6,7",
+    "desc": "Die Leibwächterin Hannah (Leighton Meester) erhält den Auftrag, Actionfilm-Superstar Jack Stapleton (Jared Padalecki) zu beschützen, der von einem Stalker bedroht wird. Jack will die Weihnachtsfeiertage bei seinen Eltern (Andie MacDowell und Walker Hayes) im verschneiten US-Bundesstaat Montana verbringen. Damit insbesondere seine Mutter sich keine Sorgen darüber macht, weshalb ihr Sohn einen Bodyguard benötigt, soll Hannah ihren Job undercover machen. Aus diesem Grund stellt Jack sie als seine neue Freundin vor, was zunächst mehr als abwegig erscheint, denn der selbstgefällige Schauspieler und die bodenständige Personenschützerin sind grundverschieden. Mit zunehmender Dauer des Auftrags ändert sich das jedoch und tatsächlich beginnt es zwischen den beiden zu funken.",
+    "label": "Neue Filme bei Netflix",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/3ePSAJ7u1u4WbtUKaQyBQAzqQeT.jpg",
+    "trailer": "",
+    "tmdb": "movie/1551025",
+    "link": "https://www.netflix.com/title/81749470"
+   }
+  ]
+ },
+ "prime": {
+  "label": "Prime Video",
+  "source": "Daten: TMDB · JustWatch",
+  "items": [
+   {
+    "title": "Der Herr der Ringe: Die Ringe der Macht",
+    "meta": "2022  ·  Serie  ·  Action & Adventure, Sci-Fi & Fantasy  ·  ★ 7,2",
+    "desc": "Bekannte und neue Charaktere müssen sich dem Wiedererstarken des Bösen in Mittelerde stellen. Von den dunkelsten Tiefen des Nebelgebirges bis zu den majestätischen Wäldern von Lindon, vom Inselkönigreich Númenor bis zu den entlegensten Winkeln der Landkarte werden diese Reiche und Charaktere ein Vermächtnis schaffen, das die Zukunft von Mittelerde prägen wird.",
+    "label": "Neue Folgen bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/k2JoKm6FCt1aurhV9taI4Zjn0ff.jpg",
+    "trailer": "https://www.youtube.com/watch?v=-aCsZkSYPGQ",
+    "tmdb": "tv/84773"
+   },
+   {
+    "title": "Geklaute Weihnachten",
+    "meta": "2026  ·  Film  ·  Familie, Komödie  ·  ★ 6,5",
+    "desc": "Als der berühmte rote Sack des Weihnachtsmanns von einer wütenden Elfe gestohlen wird, ist Weihnachten in Gefahr. Da die wichtigste Nacht des Jahres immer näher rückt, rekrutiert der Weihnachtsmann einen Dieb von seiner \"Liste der Unartigen\", der mit Hilfe von Elfen und Rentieren schnell eine Truppe kriminell begabter Außenseiter zusammenstellt, um den überraschendsten Coup ihres Lebens zu landen.",
+    "label": "Neue Filme bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5dYCtJNF81LXOQJ1ohkoGXlIBQb.jpg",
+    "trailer": "https://www.youtube.com/watch?v=UsDVwgGQKxw",
+    "tmdb": "movie/1137888"
+   },
+   {
+    "title": "Dune: Part Two",
+    "meta": "2024  ·  Film  ·  Science Fiction, Abenteuer  ·  ★ 8,1",
+    "desc": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/zYLP7Uiqz6XqoiQLAu4XQ6DRUMz.jpg",
+    "trailer": "",
+    "tmdb": "movie/693134"
+   },
+   {
+    "title": "The Rookie",
+    "meta": "2018  ·  Serie  ·  Krimi, Drama  ·  ★ 8,5",
+    "desc": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+    "trailer": "",
+    "tmdb": "tv/79744"
+   },
+   {
+    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "meta": "2025  ·  Film  ·  Animation, Action  ·  ★ 8,8",
+    "desc": "Während die Mitglieder des Dämonentöter-Korps und die Hashira in Vorbereitung auf den bevorstehenden Kampf gegen die Dämonen ein gemeinsames Krafttrainingsprogramm, das Hashira-Training, absolvieren, taucht Muzan Kibutsuji in der Ubuyashiki-Villa auf. Da der Leiter des Dämonenkorps in Gefahr ist, eilen Tanjiro und die Hashira zum Hauptquartier, werden aber von Muzan Kibutsuji in einen tiefen Abstieg in einen mysteriösen Raum gestürzt. Das Ziel, in das Tanjiro und das Dämonentöter-Korps gestürzt sind, ist die Festung der Dämonen - die Unendlichkeitsburg. Und so ist das Schlachtfeld für die finale Schlacht zwischen dem Dämonentöterkorps und den Dämonen bereitet.",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/cqlahADJmDdqQvLAPuEYD6EKPAN.jpg",
+    "trailer": "",
+    "tmdb": "movie/1311031"
+   },
+   {
+    "title": "The Chosen",
+    "meta": "2019  ·  Serie  ·  Action & Adventure, Familie  ·  ★ 8,9",
+    "desc": "Das Leben des Christus gesehen durch die Augen derer, die ihn kannten.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+    "trailer": "",
+    "tmdb": "tv/85077"
+   },
+   {
+    "title": "Mad Max: Fury Road",
+    "meta": "2015  ·  Film  ·  Action, Abenteuer  ·  ★ 7,6",
+    "desc": "Bei seinen Reisen durch die postapokalyptische Ödnis der Zukunft wird Max von den Schergen des Warlords Immortan Joe gefangen genommen und als lebende Blutkonserve für den schwerkranken Krieger Nux verwendet. Als Imperator Furiosa, eine wichtige Handlangerin Joes, den Herrscher hintergeht, indem sie seine fünf Frauen befreit und während einer Handelsmission mit ihnen an Bord ihres Kriegslasters flieht, ruft der Warlord sein Heer zur Verfolgung auf. Zu den Kriegern gehört auch Nux, der Max zur Blutversorgung an seinen Wagen schnallt. Doch während des ersten Gefechts zwischen Joes Leuten und Furiosa kann sich Max befreien und bildet von da eine Zweckgemeinschaft mit Furiosa und den Frauen, während sie weiter unerbittlich von den Truppen Joes gejagt werden …",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/uT895WNwm0aIJRtGizcQhrejWUo.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/6zI7lI5Usf5z6wXH9KPWvGWvKS7.jpg",
+    "trailer": "",
+    "tmdb": "movie/76341"
+   },
+   {
+    "title": "Blade Runner 2099",
+    "meta": "2026  ·  Serie  ·  Sci-Fi & Fantasy, Drama  ·  ★ 6,4",
+    "desc": "Cora, eine flüchtige Frau, die zur Blade Runnerin wurde, tut sich mit Olwen zusammen - einer sterbenden Replikantin -, um im wiederauferstandenen Los Angeles einen Flüchtigen aufzuspüren. Gemeinsam decken sie eine Wahrheit auf, die ihre zerbrechliche Stadt zu zerstören droht.",
+    "label": "Neue Folgen bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+    "trailer": "https://www.youtube.com/watch?v=POu4zDIxIus",
+    "tmdb": "tv/171802"
+   },
+   {
+    "title": "Der Astronaut – Project Hail Mary",
+    "meta": "2026  ·  Film  ·  Science Fiction, Abenteuer  ·  ★ 8,6",
+    "desc": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist. Er ist anscheinend der einzige Überlebende einer Raumfahrtmission, Millionen Kilometer von zu Hause entfernt, auf einem Flug ins Tau-Ceti-Sternsystem. Aber was erwartet ihn dort? Und warum sind alle anderen Besatzungsmitglieder tot? Nach und nach dämmert es Grace, dass von seinem Überleben nicht nur die Mission, sondern die Zukunft der gesamten Erdbevölkerung abhängt.",
+    "label": "Neue Filme bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qUraey7aJVaqx6NhlXl5Q7Z1rEX.jpg",
+    "trailer": "https://www.youtube.com/watch?v=3UpWQEyOKe8",
+    "tmdb": "movie/687163"
+   },
+   {
+    "title": "Krieg der Welten",
+    "meta": "2025  ·  Film  ·  Science Fiction, Thriller  ·  ★ 4,0",
+    "desc": "Will Radford ist ein Top-Cybersicherheitsanalytiker des Heimatschutzes, der potenzielle Bedrohungen für die nationale Sicherheit durch ein Massenüberwachungsprogramm aufspürt, bis ihn eines Tages ein Angriff eines unbekannten Wesens dazu bringt, sich zu fragen, ob die Regierung etwas vor ihm verbirgt … und vor dem Rest der Welt.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/3dQfE0RRDgPEtTDY5iTM92DaqGA.jpg",
+    "trailer": "",
+    "tmdb": "movie/755898"
+   },
+   {
+    "title": "The Mentalist",
+    "meta": "2008  ·  Serie  ·  Krimi, Drama  ·  ★ 8,4",
+    "desc": "Der Job des charismatischen Ex-TV-Show-Stars Patrick Jane innerhalb des California Bureau of Investigation ist es, die Ermittlungen einer Spezialeinheit zu unterstützen. Jane, der seine Karriere als \"Mentalist\" mit vermeintlich übersinnlichen Fähigkeiten nach einer familiären Tragödie beendete, besitzt eine unvergleichliche Beobachtungsgabe und verblüffende Kombinationsfähigkeiten.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/4GrRdnfrxNZw5hr2OA4NGZfxX3U.jpg",
+    "trailer": "",
+    "tmdb": "tv/5920"
+   },
+   {
+    "title": "Die zwölf Geschworenen",
+    "meta": "1957  ·  Film  ·  Drama  ·  ★ 8,6",
+    "desc": "Zwölf Geschworene verhandeln im Juryraum in brütender Hitze über das Schicksal eines Jungen, der angeklagt ist, seinen Vater getötet zu haben. Als das Urteil \"Schuldig\" beinahe feststeht, formuliert der Geschworene Nr. 8 seine Zweifel. Gegen den teils erbitterten Widerstand der Mehrheit entwickelt er nach und nach mit ruhiger Logik seine Argumente. Der Kampf der Meinungen setzt unerwartete Vorurteile und Charakterzüge der zwölf Männer frei, deren Gewissensprüfungen für den Angeklagten ausfallen.",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/qqHQsStV6exghCM7zbObuYBiYxw.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/iwTxk2SWQBxCR3tnDnLOqxHn01u.jpg",
+    "trailer": "",
+    "tmdb": "movie/389"
+   },
+   {
+    "title": "Off Campus",
+    "meta": "2026  ·  Serie  ·  Drama  ·  ★ 8,8",
+    "desc": "Hannah Wells gibt Eishockey-Kapitän Garrett Graham Nachhilfe, um ihren Schwarm zu erobern. Doch aus ihrem Deal entsteht eine echte Verbindung, während sich beide ihrer Vergangenheit stellen. Zusammen mit ihren Freunden Logan, Dean, Tucker und Allie navigieren sie durch das Chaos aus College-Leben und Liebe.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/cdD0InWMH4e6AxceQs93fQRYsfO.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
+    "trailer": "",
+    "tmdb": "tv/273240"
+   },
+   {
+    "title": "Der Hobbit - Die Schlacht der fünf Heere",
+    "meta": "2014  ·  Film  ·  Action, Abenteuer  ·  ★ 7,3",
+    "desc": "Nachdem Smaug besiegt wurde, sitzt Thorin endlich auf dem Zwergenthron und hat sein Reich wieder. Doch der Kampf gegen den Drachen hat Spuren hinterlassen. Die Stadt Esgaroth wurde zerstört, ihre Bewohner sind nun obdachlos. Doch Thorin verweigert jede Hilfe genauso wie die Rückgabe von Teilen des Schatzes, die Smaug gestohlen hatte. Hobbit Bilbo versucht zwischen Zwergen, Elben und den Bürgern zu vermitteln, doch vergeblich. Thorin hält ihn für einen Verräter und auch Gandalf kann nichts mehr ausrichten. Es wird aufgerüstet und bald stehen sich die Armeen gegenüber…",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/mNZ4MxL0KdW9VBMXSAhiiGFDYaa.jpg",
+    "trailer": "",
+    "tmdb": "movie/122917"
+   },
+   {
+    "title": "Undercover-Liebe",
+    "meta": "2026  ·  Serie  ·  Komödie, Drama  ·  ★ 8,8",
+    "desc": "Yoon Yi-jun, der Erbe der Taekang-Gruppe, ist der Hauptverdächtige in einem Mordfall. Um die Wahrheit aufzudecken, schleust sich Kang Jae-hee als männlicher Sekretär ein. Doch je näher sie der Wahrheit kommen, desto näher kommen sich auch Yi-jun und Jae-hee. Werden Jae-hee, die ihre wahre Identität verbirgt, und Yi-jun, der ein Geheimnis hütet, einander ihre wahren Gefühle offenbaren?",
+    "label": "Neue Folgen bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/fFcn3MngCVaQ19kAraXgmIOshN0.jpg",
+    "trailer": "",
+    "tmdb": "tv/303745"
+   },
+   {
+    "title": "Fall 2: Deadpoint",
+    "meta": "2026  ·  Film  ·  Thriller  ·  ★ 7,2",
+    "desc": "Während eines gefährlichen Aufstiegs am thailändischen Mount Kwan sitzen zwei Kletterer in schwindelerregender Höhe fest; dort machen die enorme Tiefe, die völlige Ausgesetztheit und die schier aussichtslosen Umstände jeden Augenblick zu einem Kampf ums Überleben.",
+    "label": "Neue Filme bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Krs0VDIjhmE",
+    "tmdb": "movie/1101412"
+   },
+   {
+    "title": "Dune",
+    "meta": "2021  ·  Film  ·  Science Fiction, Abenteuer  ·  ★ 7,8",
+    "desc": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/34Hr4bEzF30jd6sEvI4HihEUEI8.jpg",
+    "trailer": "",
+    "tmdb": "movie/438631"
+   },
+   {
+    "title": "Supernatural",
+    "meta": "2005  ·  Serie  ·  Drama, Mystery  ·  ★ 8,3",
+    "desc": "Als Jungen verloren Sam und Dean Winchester ihre Mutter an eine mysteriöse und dämonische übernatürliche Kraft. Anschließend erklärte ihr Vater ihnen das paranormale Böse bei, das in den dunklen Ecken und auf den Nebenstraßen Amerikas lebt und wie man es tötet. Jetzt durchqueren die Winchester-Brüder das Land und bekämpfen jede Art von übernatürlicher Bedrohung, die ihnen auf dem Weg begegnet.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/fOVIpyRhNCUbKTn9ZDxYduyLwB.jpg",
+    "trailer": "",
+    "tmdb": "tv/1622"
+   },
+   {
+    "title": "Der Herr der Ringe - Die Rückkehr des Königs",
+    "meta": "2003  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 8,5",
+    "desc": "Saurons Heer will Minas Tirith angreifen, die in Felsen errichtete Hauptstadt von Gondor. Angesichts der Bedrohlichkeit des feindlichen Heeres wiegt es umso schwerer, dass Gondors König fehlt und nur der schwächliche Truchsess Denethor über das einst mächtige Königreich wacht. Wird Aragorn die Kraft aufbringen, jene Aufgabe zu übernehmen, für die sein Schicksal ihn bestimmt hat? Während Gandalf verzweifelt versucht, die mutlosen Kämpfer von Gondor zu motivieren, sammelt Théoden die Krieger von Rohan, um am Kampf teilzunehmen. Aber obwohl sie tapfer und leidenschaftlich Widerstand leisten, haben die Streitkräfte der Menschen dem überwältigenden Ansturm der feindlichen Legionen gegen das Königreich kaum etwas entgegenzusetzen. Jeder Sieg fordert große Opfer. Trotz der starken Verluste stellen sich die Gefährten der größten Schlacht ihres Lebens - vereint durch ein einziges Ziel: Sauron muss so lange abgelenkt werden, bis Frodo den Ring vernichtet hat...",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uFjlP9U9UOZAzGB25HUtmlEpXbc.jpg",
+    "trailer": "",
+    "tmdb": "movie/122"
+   },
+   {
+    "title": "Avatar - Der Herr der Elemente",
+    "meta": "2005  ·  Serie  ·  Animation, Action & Adventure  ·  ★ 8,8",
+    "desc": "Im Mittelpunkt von „Avatar: Der Herr der Elemente“ steht der zwölfjährige Aang, der in einer von der Feuernation beherrschten asiatischen Fantasy-Welt lebt. Aang ist nicht nur der letzte Luftbändiger, sondern auch der Avatar, der Herr über alle Elemente. Er ist derjenige, der eigentlich Wasser, Erde, Luft und Feuer beherrschen sollte. Doch der Avatar war 100 Jahre lang in einem Gletscher am Südpol eingefroren, und während dieser Zeit ist die Feuernation ihrem Ziel der totalen Weltherrschaft immer näher gekommen. Erst als Aang von Katara, einer Wasserbändigerin, und deren Bruder Sokka aus dem ewigen Eis befreit wird, hat er eine Chance, seine Mission zu erfüllen: Er muss die aus den Fugen geratene Welt retten und die Balance der Elemente wiederherstellen. Eine große Herausforderung für einen Zwölfjährigen – schließlich muss er noch Vieles lernen.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/kU98MbVVgi72wzceyrEbClZmMFe.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wGAz0skYHUOB8LzZLtVcMjOAOZz.jpg",
+    "trailer": "",
+    "tmdb": "tv/246"
+   },
+   {
+    "title": "Red One - Alarmstufe Weihnachten",
+    "meta": "2024  ·  Film  ·  Action, Abenteuer  ·  ★ 6,9",
+    "desc": "Nachdem der Weihnachtsmann – Codename: RED ONE – entführt wurde, muss sich der Sicherheitschef des Nordpols mit dem berüchtigtsten Kopfgeldjäger der Welt in einer actiongeladenen Mission zusammenschließen, um Weihnachten zu retten.",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ezZOzHzJhuosyeg1xV0VwJyMekJ.jpg",
+    "trailer": "",
+    "tmdb": "movie/845781"
+   },
+   {
+    "title": "Maxton Hall – Die Welt zwischen uns",
+    "meta": "2024  ·  Serie  ·  Drama  ·  ★ 8,3",
+    "desc": "Steht die ehrgeizige Stipendiatin Ruby Bell aus einfachen Verhältnissen, die auf dem elitären Maxton Hall Privatcollege einzig und allein auf ihren Lebenstraum hinarbeitet: das Studium an der Oxford University. Ihre sorgfältig geordnete Welt gerät jäh aus den Fugen, als sie unfreiwillig Zeugin eines brisanten Geheimnisses wird, das sie mitten ins Fadenkreuz des überprivilegierten und arroganten Schülers James Beaufort rückt. Der gutaussehende Erbe eines Modehauses versucht fortan, Rubys Schweigen zu erkaufen. Und obwohl die beiden aus unterschiedlichen Welten kommen, werden sie bald alles aufs Spiel setzen, um zusammen zu sein. Aber können sie den Abgrund, der sie trennt, wirklich überwinden?",
+    "label": "Neue Folgen bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
+    "trailer": "",
+    "tmdb": "tv/250670"
+   },
+   {
+    "title": "Glennkill: Ein Schafskrimi",
+    "meta": "2026  ·  Film  ·  Komödie, Mystery  ·  ★ 7,8",
+    "desc": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen bewusst, dass sie selbst nun die Ermittlungen übernehmen müssen. Also folgen sie der Spur der Beweise und machen menschliche Verdächtige ausfindig. Dabei beweisen sie, dass auch Schafe brillant darin sein können, Verbrechen aufzuklären.",
+    "label": "Neue Filme bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/AsYAR08tFOhzyR4dsom0SdrgfAc.jpg",
+    "trailer": "",
+    "tmdb": "movie/1301421"
+   },
+   {
+    "title": "Inception",
+    "meta": "2010  ·  Film  ·  Action, Science Fiction  ·  ★ 8,4",
+    "desc": "Beim Versuch in das Unterbewusstsein des Industriellen Saito einzudringen, stoßen Cobb und seine Mitstreiter auf unerwartete Schwierigkeiten. Saito hatte Verteidigungsstrategien gegen den Gedankendiebstahl trainiert und baut nun einen Abwehrriegel auf, doch erst der Verrat eines Kollegen lässt den Versuch scheitern, dem Schlafenden Geheimnisse zu entlocken. Da seine Auftraggeber unbedingten Erfolg gefordert hatten, muss Cobb, der auf Grund einer drohenden Verurteilung nicht mehr in die USA zurück kann, fliehen, doch Saito kommt ihm zuvor. Allerdings nicht um ihn zu bestrafen, sondern um ihm einen Deal vorzuschlagen.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/t5WUY5ZSxwVIVExaMZmmIj88BKA.jpg",
+    "trailer": "",
+    "tmdb": "movie/27205"
+   },
+   {
+    "title": "Pokémon",
+    "meta": "1997  ·  Serie  ·  Animation, Action & Adventure  ·  ★ 8,0",
+    "desc": "Ash Ketchum hat nur eines im Sinn: Er möchte der weltbeste Pokemontrainer werden! Pokemon, das sind kleine tierähnliche Wesen, die von Menschen eingefangen werden können. Leute, die die Kräfte ihrer Pokemon trainieren und in einem Kampf messen, werden Pokemontrainer genannt. Schnell merkt Ash jedoch, dass das Pokemontraining nicht nur aus Spaß besteht und er auch einige Pflichten seinen kleinen Monstern gegenüber hat. Ein praktisch unendliches Abenteuer beginnt für Ash.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/yYpQV25I7XB6S0POJOScPjxYWV5.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uoBwsiZNyOFDBh9WdDhpxc2JERM.jpg",
+    "trailer": "",
+    "tmdb": "tv/60572"
+   },
+   {
+    "title": "Der Herr der Ringe - Die Gefährten",
+    "meta": "2001  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 8,5",
+    "desc": "Dem Hobbit Bilbo Beutlin fällt zufällig ein machtvoller Ring in die kleinen Hände. Dieses Schmuckstück erlaubte es dem finsteren Herrscher Sauron einst, die Welt zu unterjochen. Der Ring schien über Jahrhunderte verloren, bis Bilbo ihn an sich nahm und seinen „Schatz“ sechzig Jahre lang bewahrte. An seinem 111. Geburtstag gibt er ihn schweren Herzens an seinen Neffen Frodo weiter und verlässt seine Heimat Mittelerde. Für den jungen Hobbit Frodo wird der Ring jedoch zur schweren Bürde. Der böse Geist Saurons, der in dem „Einen“ gefangen ist, wird immer stärker. Frodo bleibt nur eine Möglichkeit: Er muss ihn vernichten. Allerdings ist das nicht gerade einfach. Nur in den ewigen Feuern des Schicksalsberges im Lande Mordor, wo der Ring geschmiedet wurde, kann er auch vernichtet werden. Doch bis dahin muss Frodo an der Seite des Zauberers Gandalf und seiner Gefährten durch Feindesland ziehen, immer verfolgt von Saurons Lakaien …",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/k6lw7hhaMDzJ170bfZfBbnipxcW.jpg",
+    "trailer": "",
+    "tmdb": "movie/120"
+   },
+   {
+    "title": "Attack on Titan",
+    "meta": "2013  ·  Serie  ·  Animation, Sci-Fi & Fantasy  ·  ★ 8,7",
+    "desc": "In 2000 Jahren lebt die Menschheit – oder das, was davon übrig ist – hinter 50 Meter hohen, gewaltigen Mauern. Diese Festung verspricht Sicherheit, doch wer sich nach draußen wagt, kehrt selten unversehrt zurück. Denn die Welt wird von riesigen Titanen beherrscht, die anscheinend nur ein Ziel haben: Menschen zu fressen! Als eines Tages ein Exemplar von ungeheuren Ausmaßen über die Mauer blickt, ahnen die Einwohner von Shiganshina schnell, dass ihrem Dorf nach hundert Jahren des Friedens erneut eine Katastrophe bevorsteht. Doch während sich die meisten hilflos ihrem Schicksal ergeben, schwört der junge Eren Jäger Rache. Eines Tages wird er die Welt jenseits der Mauern entdecken und die Titanen allesamt vernichten!",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qlbcGr0EYKRICD0MTrIwnIztQna.jpg",
+    "trailer": "",
+    "tmdb": "tv/1429"
+   },
+   {
+    "title": "Gladiator",
+    "meta": "2000  ·  Film  ·  Action, Drama  ·  ★ 8,2",
+    "desc": "Der gefeierte römische Feldherr Maximus wird vom sterbenden Kaiser Marcus Aurelius gebeten, seine Nachfolge anzutreten. Um dies zu verhindern, tötet Aurelius’ Sohn seinen Vater und ordnet die Exekution von Maximus und seiner Familie an. Maximus gelingt die Flucht. Verwundet wird er von einem Sklavenhändler gefangen genommen und muss sich fortan als Gladiator beweisen. Als Kampfmaschine hat er schließlich nur noch ein Ziel: Rache an seinem Peiniger zu nehmen …",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/32wJunadteAxUkXnbQ1lHjjp5pa.jpg",
+    "trailer": "",
+    "tmdb": "movie/98"
+   },
+   {
+    "title": "The Terminal List – Die Abschussliste",
+    "meta": "2022  ·  Serie  ·  Action & Adventure, Drama  ·  ★ 8,0",
+    "desc": "Lt. Commander James Reece sinnt auf Rache, als er die mysteriösen Kräfte untersucht, die hinter dem Mord an seinem gesamten Zug stecken. Frei von der Kommandostruktur des Militärs wendet Reece die Lektionen an, die er in fast zwei Jahrzehnten Kriegsführung gelernt hat, um die Verantwortlichen zur Strecke zu bringen.",
+    "label": "Neue Folgen bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/unrIQnCLVtImAy9r58r0VqPMHfx.jpg",
+    "trailer": "",
+    "tmdb": "tv/120911"
+   },
+   {
+    "title": "Apokalypse Z - Neue Welt",
+    "meta": "2026  ·  Film  ·  Action, Thriller  ·  ★ 6,1",
+    "desc": "Nach dem Ausbruch des TSJ-Virus sind die Kanarischen Inseln zum letzten Zufluchtsort Europas geworden. Als sich eine Spezialeinheit auf das spanische Festland begibt, um dringend benötigte Vorräte zu beschaffen, schließt sich Roberto der Mission mit eigenen Absichten an. Was als riskanter Versorgungseinsatz beginnt, entwickelt sich zu einem Kampf ums Überleben, bei dem die Gruppe auf Horden Infizierter trifft und ihre unterschiedlichen Interessen zunehmend zum Problem werden. Zwischen Misstrauen und der ständigen Gefahr müssen Roberto und seine Begleiter entscheiden, wie weit sie gehen wollen, um sich selbst und andere zu schützen.",
+    "label": "Neue Filme bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/cetKHC0wHV7xtwJmC1azDqB7jH8.jpg",
+    "trailer": "",
+    "tmdb": "movie/1507696"
+   },
+   {
+    "title": "The Dark Knight",
+    "meta": "2008  ·  Film  ·  Action, Thriller  ·  ★ 8,5",
+    "desc": "Gemeinsam mit Bezirksstaatsanwalt Harvey Dent und Lieutenant James Gordon versucht der im Fledermauskostüm agierende Milliardär Bruce Wayne dem Verbrechen in Gotham City Einhalt zu gebieten. Wie aus dem Nichts taucht plötzlich ein psychotischer Superverbrecher auf - der Joker. In seiner wahnhaften Vision möchte er die Stadt in Chaos und Anarchie stürzen und Batman scheint der einzige, der ihn stoppen kann. Bis es zum endgültigen Show-Down kommt, wird aber viel Blut fließen und auch Menschen die Bruce Wayne nahe stehen, könnten Opfer werden.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/z1DfRQf2CgnROyhVZ6ch8FbWt71.jpg",
+    "trailer": "",
+    "tmdb": "movie/155"
+   },
+   {
+    "title": "Two and a Half Men",
+    "meta": "2003  ·  Serie  ·  Komödie  ·  ★ 7,4",
+    "desc": "Charlie ist ein recht wohlhabender Junggeselle mit einem Haus am Strand und einem Jaguar in der Garage. Nachdem sich sein Bruder Alan hat scheiden lassen zieht er mit seinem Sohn bei Onkel Charlie ein. Ganz klar, dass dessen \"Malibu Lifestyle\" nun völlig durcheinander kommt. Nach einigen Anfangsschwierigkeiten läuft der Alltag in der Männer-WG eigentlich ganz gut, wären da nicht die ständigen Kontrollbesuche ihrer Mutter Evelyn. Außerdem versucht Nachbarin Rose alles, um nur in der Nähe von Charlie sein zu können.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
+    "trailer": "",
+    "tmdb": "tv/2691"
+   },
+   {
+    "title": "Der Herr der Ringe - Die zwei Türme",
+    "meta": "2002  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 8,4",
+    "desc": "Der Weg der Gefährten hat sich geteilt. Ringträger Frodo und sein treuer Begleiter Sam treffen in den Bergen von Emyn Muil auf Gollum, dem einst Bilbo Beutlin den Einen Ring wegnahm. Gollums Versuch, den mächtigen Ring von Frodo zu stehlen, misslingt, doch die Hobbits bringen es nicht übers Herz, die Kreatur zu töten. Stattdessen soll Gollum die beiden nach Mordor an die Pforten von Barad-Dûr, Saurons Festung, führen, wo Frodo den Ring vernichten will. Währenddessen folgen Aragorn, Elben-Bogenschütze Legolas und Zwerg Gimli den Spuren der von Orks verschleppten Hobbits. Im Menschenkönigreich Rohan ersuchen sie Unterstützung. Doch König Theoden steht unter einem tödlichen Bann Saurons. Erst als Gandalf als wiedergeborener weißer Zauberer zurückkehrt, wendet sich das Blatt. Er befreit Theoden von dem Fluch und bringt die Menschen von Rohan hinter sich. Unterdessen rückt Saurons Verbündeter Saruman mit einer 10.000 Mann starken Armee von Uruk-hais in RIchtung der Menschenstadt vor...",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/tgBCeAjPwXeUaf8LsRL0LzBIcdR.jpg",
+    "trailer": "",
+    "tmdb": "movie/121"
+   },
+   {
+    "title": "Der Hobbit - Eine unerwartete Reise",
+    "meta": "2012  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 7,4",
+    "desc": "Mit dem Besuch des weisen Zauberers Gandalf verändert sich das beschauliche Leben eines Hobbits für immer. Zögerlich schließt sich der unbedarfte Bilbo mit Gandalf der Mission von 13 mutigen Zwergen an, die ihr Reich zurückerobern wollen. Der furchterregende Drache Smaug, der es einst zerstörte, ist seit Jahrzehnten verschwunden. Doch ist das Monstrum wirklich tot und können die großen Gefahren dieses Abenteuers, darunter gefräßige Orks und wütende Trolle, wirklich von so kleinen Helden überwunden werden?",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/bPYCAzOB3M3PZ91BpQzJeReKkP8.jpg",
+    "trailer": "",
+    "tmdb": "movie/49051"
+   },
+   {
+    "title": "Fallout",
+    "meta": "2024  ·  Serie  ·  Action & Adventure, Sci-Fi & Fantasy  ·  ★ 8,1",
+    "desc": "Basierend auf der größten Videospiel-Reihe aller Zeiten, erzählt „Fallout“ die Geschichte von Besitzenden und Besitzlosen in einer Welt, in der es fast nichts mehr zu besitzen gibt. 200 Jahre nach der Apokalypse ist eine friedliche Bewohnerin eines gemütlichen Atombunkers gezwungen, an die Oberfläche zurückzukehren… und ist erschüttert über das Ödland, das sie dort erwartet.",
+    "label": "Neue Folgen bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+    "trailer": "",
+    "tmdb": "tv/106379"
+   },
+   {
+    "title": "The Mongoose",
+    "meta": "2026  ·  Film  ·  Action, Thriller  ·  ★ 6,6",
+    "desc": "Ein fälschlicherweise beschuldigter Kriegsheld, der nichts zu verlieren hat, führt die Polizei auf eine epische, im Fernsehen übertragene Verfolgungsjagd, unterstützt von Mitgliedern seines ehemaligen Bataillons der Spezialeinheiten der Armee und von einem faszinierten Publikum, das seine sichere Flucht anfeuert, genau beobachtet.",
+    "label": "Neue Filme bei Prime Video",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nNMAZ9d83p5xjgPDVMoTMbxXjrc.jpg",
+    "trailer": "",
+    "tmdb": "movie/1294189"
+   }
+  ]
+ },
+ "wow": {
+  "label": "WOW",
+  "source": "Daten: TMDB · JustWatch",
+  "items": [
+   {
+    "title": "Hertha BSC – SV Darmstadt 98",
+    "meta": "2. Bundesliga  ·  Sa 13:00 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-12T12:00:00Z"
+   },
+   {
+    "title": "Holstein Kiel – Hannover 96",
+    "meta": "2. Bundesliga  ·  Sa 13:00 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-12T12:00:00Z"
+   },
+   {
+    "title": "Eintracht Braunschweig – Karlsruher SC",
+    "meta": "2. Bundesliga  ·  Sa 13:00 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-12T12:00:00Z"
+   },
+   {
+    "title": "Borussia Dortmund – FC Augsburg",
+    "meta": "Bundesliga  ·  Sa 15:30 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-12T14:30:00Z"
+   },
+   {
+    "title": "VfB Stuttgart – 1. FC Union Berlin",
+    "meta": "Bundesliga  ·  Sa 15:30 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-12T14:30:00Z"
+   },
+   {
+    "title": "1. FC Köln – RB Leipzig",
+    "meta": "Bundesliga  ·  Sa 15:30 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-12T14:30:00Z"
+   },
+   {
+    "title": "SC Paderborn 07 – SV 07 Elversberg",
+    "meta": "Bundesliga  ·  Sa 15:30 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-12T14:30:00Z"
+   },
+   {
+    "title": "Borussia Mönchengladbach – Eintracht Frankfurt",
+    "meta": "Bundesliga  ·  Sa 18:30 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-12T17:30:00Z"
+   },
+   {
+    "title": "Dynamo Dresden – Energie Cottbus",
+    "meta": "2. Bundesliga  ·  Sa 20:30 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-12T19:30:00Z"
+   },
+   {
+    "title": "VfL Bochum – 1. FC Heidenheim 1846",
+    "meta": "2. Bundesliga  ·  So 13:30 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-13T12:30:00Z"
+   },
+   {
+    "title": "SpVgg Greuther Fürth – VfL Wolfsburg",
+    "meta": "2. Bundesliga  ·  So 13:30 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-13T12:30:00Z"
+   },
+   {
+    "title": "VfL Osnabrück – FC St. Pauli",
+    "meta": "2. Bundesliga  ·  So 13:30 Uhr",
+    "desc": "Live bei WOW.",
+    "label": "Live-Sport bei WOW",
+    "images": [],
+    "utc": "2026-12-13T12:30:00Z"
+   },
+   {
+    "title": "The Gilded Age",
+    "meta": "2022  ·  Serie  ·  Drama  ·  ★ 7,7",
+    "desc": "Marian Brook ist Spross einer alteingesessenen, konservativen Familie im New York der 1880er Jahre. Sie kommt mit einer Nachbarsfamilie in Kontakt, der der skrupellose Eisenbahn-Tycoon George Russell vorsteht. Dessen Sohn ist der schnittige und zugängliche Larry, daneben gehört die ehrgeizige Ehefrau Bertha zur Familie. Die Tatsache, dass die Russells eben erst „kürzlich“ zu ihrem Reichtum gekommen sind, bildet eine Barriere für den Einstieg in die höhere Gesellschaft, in der Familientradition groß geschrieben wird. Marian stößt in eine neue Welt vor, die sich direkt vor ihrer Haustür befindet.",
+    "label": "Neue Folgen bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/eTAHRmVSE0vdtpvjzxOiM5yuQhs.jpg",
+    "trailer": "https://www.youtube.com/watch?v=wKj1cMz3yfI",
+    "tmdb": "tv/81723"
+   },
+   {
+    "title": "Michael",
+    "meta": "2026  ·  Film  ·  Musik, Drama  ·  ★ 8,5",
+    "desc": "Der junge Michael Jackson wird als achtes von zehn Kindern unter der strengen Führung seines Vaters Joe früh für eine Musikkarriere gedrillt wird. Mit der Familienband Jackson Five feiert er erste Erfolge, im Alter von 13 Jahren startet er bereits die Solokarriere. Auch im Erwachsenenalter ist sein Leben von der Musik dominiert. Ende der 1970er-Jahre lernt er bei Filmarbeiten Diana Ross und den Produzenten Quincy Jones kennen, was seine musikalische Ausrichtung grundlegend verändert. Das von Jones produzierte Album \"Off the Wall\" (1979) wird ein großer Erfolg, der 1982 durch die bahnbrechende und meistverkaufte Platte \"Thriller\" noch übertroffen wird. Parallel zu diesem Aufstieg kommt es zum Bruch mit seinem Vater Joe, den Jackson als Manager entlässt und durch den Anwalt John Branca ersetzt.",
+    "label": "Neue Filme bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uEk5QnmWN8t8t0rZ8gvOITg2yuR.jpg",
+    "trailer": "https://www.youtube.com/watch?v=FAIDTS_yU_Y",
+    "tmdb": "movie/936075"
+   },
+   {
+    "title": "Liebe braucht keine Ferien",
+    "meta": "2006  ·  Film  ·  Komödie, Liebesfilm  ·  ★ 7,1",
+    "desc": "Sitzengelassen, Enttäuscht, Hintergangen. Das dürfte auf den ersten Blick wohl alles sein, was die urbane Medienfrau Amanda aus Los Angeles und die Londoner Journalistin Iris aus der englischen Provinz verbindet. Dennoch bringt sie die Suche nach absolut männerfreien Weihnachtsfeiertagen und zwei Wochen Erholung für den emotionalen Haushalt zusammen und auf die gleiche Lösung: ein Wohnungstausch auf Zeit. Sie tauschen die Seiten des Atlantiks, Häuser, Autos und irgendwie ihr Leben. Nur damit, dass der Tapetenwechsel auch für eine neue Liebe sorgt, hätten sie nie gerechnet. Neben der Begegnung mit regionalen Gepflogenheiten wartet so in England der unwiderstehliche Charme Grahams auf Amanda während Iris in Amerika von Miles' herzlichem Ungestüm verführt wird.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8gKJOyPNVJ7FAZXftdzi1OjdCKI.jpg",
+    "trailer": "",
+    "tmdb": "movie/1581"
+   },
+   {
+    "title": "Law & Order: Special Victims Unit",
+    "meta": "1999  ·  Serie  ·  Krimi, Drama  ·  ★ 8,0",
+    "desc": "Bei Polizei und Staatsanwaltschaft gelten Sexualverbrechen als besonders abscheulich. In New York City gehören die engagierten Detectives, die in diesen brutalen Fällen ermitteln, zur Sondereinheit für Sexualdelikte. Dies sind ihre Geschichten. Innerhalb der New Yorker Polizei gibt es eine Sondereinheit, die Special Victims Unit. Die Fälle, die das SVU untersucht, beschränken sich ausschließlich auf Sexualdelikte und Verbrechen an Kindern",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+    "trailer": "",
+    "tmdb": "tv/2734"
+   },
+   {
+    "title": "Der Soldat James Ryan",
+    "meta": "1998  ·  Film  ·  Kriegsfilm, Drama  ·  ★ 8,2",
+    "desc": "Aus der Sicht einer Einheit amerikanischer Soldaten beginnt der Film am Tag der historischen D-Day-Invasion des 2. Weltkrieges mit der Landung am Strand. Von hier aus startet die Einheit zu einem gefährlichen Sonderauftrag: Captian John Miller muss mit seinen Männern hinter die feindlichen Linien dringen, um den Gefreiten James Ryan zu finden, dessen drei Brüder auf dem Schlachtfeld gestorben sind. Angesichts dieser schier unlösbaren Aufgabe beginnen die Männer an ihren Befehlen zu zweifeln. Warum acht Leben riskieren, um eines zu retten ? Umgeben von der brutalen Realität des Krieges sucht jeder nach seiner eigenen Antwort. Und sie suchen nach der Stärke, über die unsichere Zukunft mit Ehre, Anstand und Mut zu triumphieren.",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/g0QGqHG2fjaIyWLtKWMqleGD27o.jpg",
+    "trailer": "",
+    "tmdb": "movie/857"
+   },
+   {
+    "title": "Chernobyl",
+    "meta": "2019  ·  Serie  ·  Drama  ·  ★ 8,7",
+    "desc": "Im April 1986 kommt es im ukrainischen Atommeiler Tschernobyl zu einer katastrophalen Kernschmelze. Feuerwehr und Ersthelfer geben alles, um den Unglücksort zu sichern und die Folgen des Ereignisses einzudämmen - doch diese sind weitreichend.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/VSo72IlEI8TUI8Z6NWgLcINjWT.jpg",
+    "trailer": "",
+    "tmdb": "tv/87108"
+   },
+   {
+    "title": "Mission: Impossible – The Final Reckoning",
+    "meta": "2025  ·  Film  ·  Action, Thriller  ·  ★ 7,2",
+    "desc": "Die Jagd ist noch nicht vorbei: Ethan Hunt und sein Team von der legendären Impossible Mission Force (IMF) sehen sich weiterhin einer extrem mächtigen und die Welt bedrohenden künstlichen Intelligenz, die nur die „Entität\" genannt wird, gegenüber. Dafür müssen sie das den Namen „Sewastopol“ tragende russische U-Boot finden, dem eine Schlüsselrolle in diesem brodelnden Konflikt zukommt. Doch mit diesem Ziel sind Hunt und sein Team natürlich nicht alleine: Auch Gabriel, letztlich ein Handlanger der Entität, sucht fieberhaft nach der Sewastopol. Denn für ihn ist sie der Schlüssel, der sozusagen das Tor zur Hölle auf Erden öffnet, mit dem die Welt ins Chaos gestürzt werden kann. Gabriel scheint in diesem erbitterten Kampf eine Geheimwaffe in der Hinterhand zu haben, denn er und Hunt haben offenbar eine gemeinsame Vergangenheit, die den IMF-Agenten nun endgültig einholt...",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/538U9snNc2fpnOmYXAPUh3zn31H.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/pon10ZnAfQFSl7FeT2947agNUKL.jpg",
+    "trailer": "",
+    "tmdb": "movie/575265"
+   },
+   {
+    "title": "LEGO Ninjago: Aufstieg der Drachen",
+    "meta": "2023  ·  Serie  ·  Animation, Action & Adventure  ·  ★ 8,1",
+    "desc": "Um Drachen vor Bösewichten zu retten, die ihre Lebenskraft rauben wollen, setzen zwei Jugendliche aus verschiedenen Welten ihre neu entdeckten Ninja-Kräfte ein.",
+    "label": "Neue Folgen bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/4vubgrPvqDKNFP1kNvHpd3do9hd.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/6EFYy5JAwYeQx3t5vj1XuibjQlS.jpg",
+    "trailer": "https://www.youtube.com/watch?v=8bCTifHJhYY",
+    "tmdb": "tv/212989"
+   },
+   {
+    "title": "Der Super Mario Galaxy Film",
+    "meta": "2026  ·  Film  ·  Familie, Komödie  ·  ★ 8,2",
+    "desc": "Die Brüder Mario und Luigi sowie Prinzessin Peach und Toad erleben ein neues Abenteuer. Geleitet von mysteriösen Sternkatapulten, reisen sie durch die Galaxie. Dabei landen sie auf verschiedenen Planeten, wo sie es mit einem neuen Gegner zu tun bekommen, aber auch auf neue Freunde treffen.",
+    "label": "Neue Filme bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/lggrFZlEDu3kmic1DnZl9c6bcD9.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Qt5NnNIAslY",
+    "tmdb": "movie/1226863"
+   },
+   {
+    "title": "Der Grinch",
+    "meta": "2000  ·  Film  ·  Familie, Komödie  ·  ★ 6,8",
+    "desc": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten. Schlechte Kindheitserfahrungen haben dazu geführt, dass er den Kindern von Whoville jedes Jahr aufs neue Weihnachten verderben will. Er kommt dann aus seiner Höhle und klaut alle Geschenke. Die kleine Cindy Lou Who erkennt, dass der Grinch in Wahrheit ein ziemlich trauriges Wesen ist und versucht, ihm zu helfen. Kann sie ihn davon überzeugen, Weihnachten mitzufeiern, oder vermiest der Griesgram auch dieses Jahr wieder die Festtage?",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/egfaghCwHDhQgag12Eix0eY4NbN.jpg",
+    "trailer": "",
+    "tmdb": "movie/8871"
+   },
+   {
+    "title": "Navy CIS",
+    "meta": "2003  ·  Serie  ·  Krimi, Drama  ·  ★ 7,6",
+    "desc": "Der Naval Crime Investigative Service wird dann gerufen, wenn Verbrechen begangen werden, die gegen den Uniform Code of Military Justice verstoßen und innerhalb der Navy stattfinden. Das Hauptquartier befindet sich in Washington D.C. und steht unter der Leitung von Special Agent Leroy Jethro Gibbs. Er selbst ist ein Veteran aus dem Irak-Krieg und hat mit moderner Technik wenig zu tun. Aus diesem Grund ermittelt er gemeinsam mit einem Elite-Team, bestehend aus dem Ballistik-Experten Tony DiNozzo, dem Technikspezialisten Tim McGee, der Forensikspezialistin Abby Sciuto sowie dem Gerichtsmediziner Ducky Mallard.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+    "trailer": "",
+    "tmdb": "tv/4614"
+   },
+   {
+    "title": "Gladiator",
+    "meta": "2000  ·  Film  ·  Action, Drama  ·  ★ 8,2",
+    "desc": "Der gefeierte römische Feldherr Maximus wird vom sterbenden Kaiser Marcus Aurelius gebeten, seine Nachfolge anzutreten. Um dies zu verhindern, tötet Aurelius’ Sohn seinen Vater und ordnet die Exekution von Maximus und seiner Familie an. Maximus gelingt die Flucht. Verwundet wird er von einem Sklavenhändler gefangen genommen und muss sich fortan als Gladiator beweisen. Als Kampfmaschine hat er schließlich nur noch ein Ziel: Rache an seinem Peiniger zu nehmen …",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/32wJunadteAxUkXnbQ1lHjjp5pa.jpg",
+    "trailer": "",
+    "tmdb": "movie/98"
+   },
+   {
+    "title": "Planet Erde II: Eine Erde - viele Welten",
+    "meta": "2016  ·  Serie  ·  Dokumentarfilm, Familie  ·  ★ 8,6",
+    "desc": "Planet Erde II nimmt uns näher mit heran als jemals zuvor, fängt überraschende Verhaltensweisen und außergewöhnliche Orte ein, die vor zehn Jahren unerreichbar gewesen sind. Zusätzlich widmet sich die Serie einem neuen Lebensraum: Zum ersten Mal legt eine richtungsweisende Naturdokumentation ihr Augenmerk in einer Episode auf die Großstadt und die verblüffenden Überlebensstrategien von Tieren im Großstadtdschungel.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/mGcfMh6BndPUdKVvC5nLGKyZMa9.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/rsGM1tH5e18SYJPZozYODqWEXfl.jpg",
+    "trailer": "",
+    "tmdb": "tv/68595"
+   },
+   {
+    "title": "Herz aus Stahl",
+    "meta": "2014  ·  Film  ·  Kriegsfilm, Drama  ·  ★ 7,5",
+    "desc": "April 1945: Die Alliierten starten im Zweiten Weltkrieg ihre finale Offensive gegen Nazi-Deutschland. Ganz vorne dabei ist ein Sherman-Panzer, der von seiner Crew liebevoll \"Fury\" getauft wurde. Angeführt wird die fünfköpfige Truppe vom kampferprobten Sergeant Wardaddy, der den Krieg bestens kennt und schon viele Schlachten geschlagen hat. Immer weiter stoßen er und seine Männer ins feindliche Gebiet vor und finden sich bald in einer gefährlichen Lage wieder. Denn plötzlich sind sie in der Unterzahl, mit dem jungen Norman Ellison ist zudem erst kürzlich ein Rookie zum Team gestoßen. Doch gegen jede Wahrscheinlichkeit wollen die tapferen Männer ein weiteres Mal bestehen und Nazi-Deutschland mitten ins Herz treffen.",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/95ckrV6wQgbffurAVmETQ5YKASL.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8vctPE05o44k4RnM2HK4sC3uUBW.jpg",
+    "trailer": "",
+    "tmdb": "movie/228150"
+   },
+   {
+    "title": "Elsbeth",
+    "meta": "2024  ·  Serie  ·  Krimi, Drama  ·  ★ 6,7",
+    "desc": "Im Mittelpunkt der US-Anwaltsserie „Elsbeth“ steht die Juristin Elsbeth Tascioni, eine recht eigenwillige, etwas schrille, aber herzliche Strafverteidigerin. Sie zieht es nach New York, wo sie nach einer erfolgreichen Karriere in Chicago neue Wege beschreiten möchte. Elsbeth Tascioni sorgt hier mit ihrer Fähigkeit, genauestens und messerscharf zu beobachten, für Aufsehen, so auch bei den Beamten des NYPD, die sie bei ihren Ermittlungen unterstützt",
+    "label": "Neue Folgen bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7lnNSbT90qwtrn1h9TvEkVFMz2P.jpg",
+    "trailer": "https://www.youtube.com/watch?v=1J-fCrWcF14",
+    "tmdb": "tv/226285"
+   },
+   {
+    "title": "Scream 7",
+    "meta": "2026  ·  Film  ·  Horror, Mystery  ·  ★ 6,2",
+    "desc": "Als in der beschaulichen Stadt, in der sich Sidney Prescott ein neues Leben aufgebaut hat, ein neuer Ghostface-Killer auftaucht, werden ihre schlimmsten Befürchtungen wahr: Ihre Tochter gerät ins Visier der Ermordung. Entschlossen, ihre Familie zu schützen, muss Sidney sich den Schrecken ihrer Vergangenheit stellen, um dem Blutvergießen ein für alle Mal ein Ende zu setzen.",
+    "label": "Neue Filme bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5VhF4IxrieKUVBYZ5As4AVphsUH.jpg",
+    "trailer": "https://www.youtube.com/watch?v=hLOPtdjQgXw",
+    "tmdb": "movie/1159559"
+   },
+   {
+    "title": "Forrest Gump",
+    "meta": "1994  ·  Film  ·  Komödie, Drama  ·  ★ 8,5",
+    "desc": "Von seiner Mutter rückhaltlos unterstützt, macht sich der geistig ein wenig zurückgebliebene Forrest Gump in die Welt auf. Er bringt Elvis seinen Tanzstil bei, findet in der jungen Jenny eine echte Freundin, wird aufgrund seines Laufvermögens ein Football-Star, steht im Vietnamkrieg seinen Mann, rettet seinen Vorgesetzten Dan Taylor vor dem sicheren Tod und wird schließlich im Shrimps-Business zum Millionär. Doch all die Zeit kann er seine große Liebe Jenny nicht vergessen.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2rNjLWhb9hjv2ZmKAZVItjuJsCP.jpg",
+    "trailer": "",
+    "tmdb": "movie/13"
+   },
+   {
+    "title": "Law & Order",
+    "meta": "1990  ·  Serie  ·  Krimi, Drama  ·  ★ 7,3",
+    "desc": "Vertreter der Polizei und der Staatsanwaltschaft klären Kriminalverbrechen in und um New York auf. Mit allen zur Verfügung stehenden Mitteln versuchen die Ermittler dabei, den oder die Straftäter zur Verantwortung zu ziehen.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+    "trailer": "",
+    "tmdb": "tv/549"
+   },
+   {
+    "title": "Django Unchained",
+    "meta": "2012  ·  Film  ·  Drama, Western  ·  ★ 8,2",
+    "desc": "Als das Sklavenpaar Django und seine Frau Broomhilda bei einer Auktion getrennt werden, hat Django nur noch ein Ziel vor Augen: seine Frau wiederzufinden. Die Gelegenheit ergibt sich für den in Fesseln Geschlagenen schneller als erwartet, als er vom früheren Zahnarzt und jetzigen Kopfgeldjäger Dr. Schultz befreit wird, damit er ihm bei der Identifikation steckbrieflich gesuchter Verbrecher behilflich sei. Zum Dank will Dr. Schultz ihn zum Kopfgeldjäger ausbilden und ihm helfen, seine Frau ausfindig zu machen. Schließlich führt Django und Dr. Schultz die Spur nach Candyland, wo Broomhilda in den Besitz des charismatischen und überaus gefährlichen Calvin Candie übergegangen ist. Sie erschleichen sich erfolgreich das Vertrauen von Candie. Doch der Haussklave Stephen durchschaut ihr Spiel…",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/2oZklIzUbvZXXzIFzv7Hi68d6xf.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/yK0qrQhi3BbOXvTNOBWHgpcbckZ.jpg",
+    "trailer": "",
+    "tmdb": "movie/68718"
+   },
+   {
+    "title": "Die fantastische Welt von Gumball",
+    "meta": "2011  ·  Serie  ·  Animation, Familie  ·  ★ 8,5",
+    "desc": "Der zwölfjährige Gumball ist ein blauer Kater, der mit seiner Familie und Freunden in der Kleinstadt Elmore lebt. Sein Vater Richard ist ein fettes, rosa Kaninchen und verheiratet mit Nicole, einer blauen Katze. Während Richard das Haus und die Kinder hütet, sorgt Familienoberhaupt Nicole mit ihrer Arbeit in der Regenbogenfabrik für den Unterhalt. Wenn Gumball wieder mal nur Streiche und Chaos im Kopf hat, ist es seine clevere vierjährige Schwester Anais, ein pinkes Häschen, die meistens eine Katastrophe abwenden kann. Gumballs bester Freund ist Darwin, ein zehnjähriger Goldfisch, der ursprünglich als Haustier zur Familie kam. Seit ihm Beine gewachsen sind, geht er mit Gumball in die Schule und wird wie das dritte Kind der Familie behandelt.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/xyJFZiUrhlNLIAGCfgfPoTz2GU4.jpg",
+    "trailer": "",
+    "tmdb": "tv/37606"
+   },
+   {
+    "title": "Jäger des verlorenen Schatzes",
+    "meta": "1981  ·  Film  ·  Abenteuer, Action  ·  ★ 7,9",
+    "desc": "Der Archäologe Dr. Henry Jones wird von Regierungsagenten auf die Bundeslade angesetzt, das Behältnis, in dem Moses Gesetzestafeln aufbewahrt wurden. Laut Geheiminformationen suchen auch die Nazis nach der Lade, da sie den Besitzer unbesiegbar machen soll. Jones, genannt Indiana Jones, reist daraufhin nach Nepal, wo er einen alten Kollegen aufspüren will, jedoch nur dessen Tochter findet, die sich ihm anschließt. Ein altes Schmuckstück führt sie nach Ägypten, wo die Nazis mit Belloqs Hilfe bereits Ausgrabungen vornehmen. So kommt es zum Wettlauf um die Auffindung der Quelle der Seelen…",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8cWx3s2Wfo15DzUyIE8scg3eNdb.jpg",
+    "trailer": "",
+    "tmdb": "movie/85"
+   },
+   {
+    "title": "Fire Country",
+    "meta": "2022  ·  Serie  ·  Drama, Krimi  ·  ★ 8,0",
+    "desc": "Bode Donovan (Max Thieriot) ist ganz unten angekommen. Nach einem schweren Schicksalsschlag ist er auf die schiefe Bahn geraten, was ihn letztendlich hinter Gitter geführt hat. Das Einzige, was ihn jetzt noch retten kann: eine zweite Chance. Diese erhält er in Form eines Resozialisierungsprojekts der Feuerwehr, in welchem Häftlingen Strafverkürzung versprochen wird, wenn sie bei der hochgefährlichen Tätigkeit bewähren. Bode nimmt an dem Feuerweh-Programm Teil und kehrt kurzerhand in seine alte Heimatstadt Edgewater in Nordkalifornien zurück, um der erfahrenen Feuerwehr-Crew im Kampf gegen gefährliche Waldbrände zur Seite zu stehen. Kann er sich im Dienst beweisen und sich endlich den Schatten der Vergangenheit stellen?",
+    "label": "Neue Folgen bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+    "trailer": "",
+    "tmdb": "tv/202297"
+   },
+   {
+    "title": "SpongeBob Schwammkopf: Piraten Ahoi!",
+    "meta": "2025  ·  Film  ·  Abenteuer, Familie  ·  ★ 6,8",
+    "desc": "In ihrem brandneuen und bisher größten Kinoabenteuer, SPONGEBOB SCHWAMMKOPF: PIRATEN AHOI!, stechen SpongeBob und seine Freunde aus Bikini Bottom in See! SpongeBob, der endlich auch zu den Großen gehören möchte und Mr. Krabs seinen Mut beweisen will, folgt dem Fliegenden Holländer - einem mysteriösen, verwegenen Geisterpiraten. Und so beginnt ein rasantes und witziges Seefahrts-Abenteuer, das ihn in die tiefsten Tiefen der Tiefsee führt, wo noch kein Schwamm zuvor gewesen ist.",
+    "label": "Neue Filme bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/pMxO1beNNFYMDM7RcDyKW5Wheuz.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/sJRCBMGkkuA8aXk56VBNaGjFJPh.jpg",
+    "trailer": "",
+    "tmdb": "movie/991494"
+   },
+   {
+    "title": "Shadow Chase - Im Netz der Diebe",
+    "meta": "2025  ·  Film  ·  Action, Krimi  ·  ★ 8,4",
+    "desc": "Wong Tak-chung ist ein pensionierter Überwachungsexperte der Polizei von Macau. Als eine Gangsterbande die Hafenstadt terrorisiert, sind seine ehemaligen Chefs allerdings am verzweifeln, weil seine Nachfolger den Verbrechern einfach nichts nachweisen können. Deshalb wird Wong aus dem Ruhestand zurück in den Dienst beordert. Gemeinsam mit einem Team junger Ermittler, die mit modernster Technologie arbeiten, nimmt der Veteran sich des Falles an, verlässt sich dabei aber lieber weiterhin auf traditionelle Methoden und seine Old-School-Ausrüstung. Dass die Kollaboration zwischen Alt und Jung, abgebrüht und nassforsch nicht gerade reibungslos abläuft, ist glücklicherweise nur ein kleines Hindernis. Denn schnell stellen sich erste Ergebnisse ein. Als Fu Long-sheng, der Boss der Verbrecher, und sein psychopathischer Sohn Hu Feng bemerken, dass Wong und sein Team ihnen auf der Spur sind, gehen sie zum Frontalangriff auf die Cops über, die nun kompromisslos zusammenhalten müssen.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5Jyh6FeadADzRSzGrjbmjkNzIFw.jpg",
+    "trailer": "",
+    "tmdb": "movie/1419406"
+   },
+   {
+    "title": "The Rookie",
+    "meta": "2018  ·  Serie  ·  Krimi, Drama  ·  ★ 8,5",
+    "desc": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+    "trailer": "",
+    "tmdb": "tv/79744"
+   },
+   {
+    "title": "Dr. Seltsam oder: Wie ich lernte, die Bombe zu lieben",
+    "meta": "1964  ·  Film  ·  Komödie, Kriegsfilm  ·  ★ 8,1",
+    "desc": "Ein geisteskranker amerikanischer General, Jack D. Ripper, fühlt sich durch die kommunistische Weltverschwörung mehr und mehr bedroht. Eines Tages dreht er völlig durch. Er setzt die amerikanische Atombombenflotte Richtung Sowjetunion in Marsch. Weil der General das Geheimnis des Rückruf-Codes schließlich mit ins Grab nimmt, ist der amerikanische Präsident Muffley gezwungen, dem Sowjetpremier am Roten Telefon alle Einzelheiten über die anschwebenden Todesbomber zu verraten. Die rote Abwehr kann alle Bomber abschießen – bis auf einen!",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/7i0L2ee4Iy0aXV6vR5u1ZmblOrx.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vdlxdhKMylSyk75QsSfs4zsPLso.jpg",
+    "trailer": "",
+    "tmdb": "movie/935"
+   },
+   {
+    "title": "Adventure Time - Abenteuerzeit mit Finn und Jake",
+    "meta": "2010  ·  Serie  ·  Animation, Komödie  ·  ★ 8,5",
+    "desc": "Der 14-jährige Finn, ein Junge mit einem merkwürdigen Hut, erlebt zusammen mit seinem besten Freund, dem magischen Hund Jake, schräge, teils surreale, aber stets spannende Abenteuer im Lande „Ooo“.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/1CC0HM4V853LUDPZSEJRKB7GrFH.jpg",
+    "trailer": "",
+    "tmdb": "tv/15260"
+   },
+   {
+    "title": "John Wick: Kapitel 4",
+    "meta": "2023  ·  Film  ·  Action, Thriller  ·  ★ 7,7",
+    "desc": "John Wick nimmt es mit seinen bisher tödlichsten Widersachern auf. Während das Kopfgeld auf ihn immer höher wird, zieht Wick in einen weltweiten Kampf gegen die mächtigsten Akteure der Unterwelt – von New York über Paris und Osaka bis nach Berlin …",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/7I6VUdPj6tQECNHdviJkUHD2u89.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uDFv0wYODTdRUvljRMs3LaX9nq3.jpg",
+    "trailer": "",
+    "tmdb": "movie/603692"
+   },
+   {
+    "title": "Hier kommen die Batwheels",
+    "meta": "2022  ·  Serie  ·  Kids, Animation  ·  ★ 7,0",
+    "desc": "",
+    "label": "Neue Folgen bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nDNUuNNoFaZFNjSwWCG5XwaOf9f.jpg",
+    "trailer": "",
+    "tmdb": "tv/155780"
+   },
+   {
+    "title": "Für immer ein Teil von dir - Reminders of Him",
+    "meta": "2026  ·  Film  ·  Liebesfilm, Drama  ·  ★ 7,7",
+    "desc": "Kenna Rowan kehrt in ihre Heimatstadt zurück, nachdem sie fünf Jahre wegen eines tragischen Fehlers im Gefängnis gesessen hat. Sie hofft, wieder mit ihrer kleinen Tochter zusammenzukommen, obwohl alle darauf bedacht sind, sie voneinander fernzuhalten. Nur eine Person in der Gegend hat sie nicht gemieden, und das ist der örtliche Barbesitzer Ledger Ward, der ein wichtiger Teil von Kennas Leben wird.",
+    "label": "Neue Filme bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/1aZRLKVhDFQJvlCi9SPa1yGF9OJ.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/fpi9G2H4uApffWS4QGzTO6OZGNG.jpg",
+    "trailer": "",
+    "tmdb": "movie/1367642"
+   },
+   {
+    "title": "Drachenzähmen leicht gemacht",
+    "meta": "2010  ·  Film  ·  Fantasy, Abenteuer  ·  ★ 7,9",
+    "desc": "Drachenzähmen leicht gemacht entführt seine Zuschauer auf eine faszinierende Wikinger-Insel, wo der Kampf gegen raffinierte Drachen zum Alltag gehört: Auf der kleinen Insel Berk, hoch oben im Norden, wird nicht lange gefackelt. Mordsstarke Wikinger müssen ihre Heimat vor wilden Drachen beschützen, die ihnen das Leben zur Hölle machen. Auch der schmächtige Teenager Hicks, Beiname „der Hüne“, ist Feuer und Flamme für die Drachenjagd – nur leider hat er im Umgang mit Waffen zwei linke Hände. Da sein Vater niemand Geringeres ist als Haudrauf „der Stoische“, Oberhaupt des Wikingerstammes und ein berühmter Drachenjäger, soll Hicks auf der Drachenschule nun auch die raue Kampfkunst der Wikinger erlernen. Doch ehe Hicks – der übrigens ein pfiffiger und begeisterter Tüftler ist – den gefürchteten Unterricht antreten kann, wird sein Dorf von einer wilden Drachen-Armada angegriffen.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/fHqXIQsntmf1zZwtLnsTxRLXg92.jpg",
+    "trailer": "",
+    "tmdb": "movie/10191"
+   },
+   {
+    "title": "Two and a Half Men",
+    "meta": "2003  ·  Serie  ·  Komödie  ·  ★ 7,4",
+    "desc": "Charlie ist ein recht wohlhabender Junggeselle mit einem Haus am Strand und einem Jaguar in der Garage. Nachdem sich sein Bruder Alan hat scheiden lassen zieht er mit seinem Sohn bei Onkel Charlie ein. Ganz klar, dass dessen \"Malibu Lifestyle\" nun völlig durcheinander kommt. Nach einigen Anfangsschwierigkeiten läuft der Alltag in der Männer-WG eigentlich ganz gut, wären da nicht die ständigen Kontrollbesuche ihrer Mutter Evelyn. Außerdem versucht Nachbarin Rose alles, um nur in der Nähe von Charlie sein zu können.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
+    "trailer": "",
+    "tmdb": "tv/2691"
+   },
+   {
+    "title": "Taxi Driver",
+    "meta": "1976  ·  Film  ·  Krimi, Drama  ·  ★ 8,1",
+    "desc": "Travis Bickle ist ein Außenseiter. Nicht zuletzt durch seinen Beruf als Taxifahrer lernt der Vietnamveteran die Gesellschaft zu hassen. Die Leere und Kälte, die von den Menschen um ihn herum auszugehen scheint, bringen ihn dazu sich Waffen zu besorgen und für den Kampf gegen den Rest der Welt zu wappnen. Beinahe per Zufall wählt er eine junge Prostituierte aus und nimmt sich ihrer an. Sein Ziel ist es, sie aus ihren Leiden zu befreien. Als er schließlich merkt, dass sie nichteinmal zu realisieren scheint unter welchen Umständen sie lebt, läuft er Amok...",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8FbDLFGRPdWaEz5hWC9wyG0d2il.jpg",
+    "trailer": "",
+    "tmdb": "movie/103"
+   },
+   {
+    "title": "Sonic the Hedgehog",
+    "meta": "2020  ·  Film  ·  Action, Science Fiction  ·  ★ 7,3",
+    "desc": "Sonic ist mit seinen 15 Jahren ein pubertierendes Powerpaket, aber dessen ist er sich selbst noch nicht wirklich bewusst. Zu seiner eigenen Sicherheit soll er sich auf dem Planeten Erde verstecken. Allerdings gibt es hierfür eine Bedingung: Die Welt soll niemals von seiner Existenz erfahren. Doch das erweist sich für den extrovertierten Igel als schier unmöglich, vor allem im Hinblick auf seine Super-Power, die er erst noch entdecken muss. Es ist also nur eine Frage der Zeit, bis jemand auf ihn aufmerksam wird. Zum Glück gerät Sonic an Tom, einen zynischen Polizisten, der aber das Herz am rechten Fleck hat. Gemeinsam nehmen es die beiden mit Sonics verrücktem Erzfeind Dr. Robotnik auf, der sie schon bald über den ganzen Planeten jagt. Eine atemberaubende Verfolgungsjagd in Schallgeschwindigkeit beginnt…",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/rj1SNscG6hiHmAOpPrEsJaMpvos.jpg",
+    "trailer": "",
+    "tmdb": "movie/454626"
+   },
+   {
+    "title": "Matlock",
+    "meta": "2024  ·  Serie  ·  Drama, Krimi  ·  ★ 6,9",
+    "desc": "Madeline „Matty“ Matlock, eine erfahrene Anwältin, kehrt nach Jahrzehnten der Pensionierung in den Beruf zurück - bei der renommierten Kanzlei Jacobson Moore.  Nach außen hin gilt sie als Frau, die durch die Spielsucht ihres Mannes alles verloren hat und sich seit dem tragischen Tod ihrer Tochter bei einem Autounfall um ihren Enkel kümmert. Doch Matty hat ein Geheimnis: Ihr echter Name ist Madeline Kingston und sie ist eine wohlhabende Frau, die noch immer glücklich verheiratet ist. Sie hat sich jedoch ein neues Leben als „Matty Matlock“ erschaffen, um einen geheimen Rachefeldzug zu führen. Der wahre Schmerz, den sie trägt, ist der Verlust ihrer Tochter, die an einer Überdosis Opioiden starb. Ihre Neuerfindung ist Teil einer sorgfältig geplanten Mission, um für den Tod ihrer Tochter Gerechtigkeit zu erlangen.",
+    "label": "Neue Folgen bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/amYND1mIdCYEGVqKEH764W4HBtb.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/6kEAVyhalzv4HCAfnLfXUcF3nQZ.jpg",
+    "trailer": "",
+    "tmdb": "tv/226174"
+   },
+   {
+    "title": "The Internship - Praktikum im Töten",
+    "meta": "2026  ·  Film  ·  Action  ·  ★ 6,4",
+    "desc": "Eine von der CIA ausgebildete Attentäterin rekrutiert andere Absolventen des geheimen Programms „The Internship“, dem auch sie angehörte und das Ihre Kindheit und die vieler anderer zerstört hat, um diese Organisation gewaltsam zu zerschlagen. Die CIA schlägt mit tödlicher Gewalt zurück.",
+    "label": "Neue Filme bei WOW",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/eUERZRVjCTNdgnESlQxyaOJ2d4K.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/swO8i4150zNjNpFESjHE28rN94M.jpg",
+    "trailer": "",
+    "tmdb": "movie/1584215"
+   }
+  ]
+ },
+ "disney": {
+  "label": "Disney+",
+  "source": "Daten: TMDB · JustWatch",
+  "items": [
+   {
+    "title": "Tracker",
+    "meta": "2024  ·  Serie  ·  Drama, Krimi  ·  ★ 7,6",
+    "desc": "Colter Shaw reist in seinem Old-School-Wohnmobil durch das Land, um der Polizei und Privatleuten bei der Aufklärung von Verbrechen und der Suche nach vermissten Personen zu helfen, bis sein neuester Fall alles verändert.",
+    "label": "Neue Folgen bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Hw6RlFyPbNM",
+    "tmdb": "tv/211288"
+   },
+   {
+    "title": "Toy Story 5",
+    "meta": "2026  ·  Film  ·  Animation, Familie  ·  ★ 8,2",
+    "desc": "Die Kult-Spielzeuge sind zurück – und diesmal trifft Spielzeug auf Technik. Woody, Buzz Lightyear, Jessie und der Rest der Bande stehen vor einer ganz neuen Herausforderung, als sie auf Lilypad treffen, ein funkelnagelneues Tablet, das sehr eigenwillige Vorstellungen davon hat, was für ihr Kind Bonnie am besten ist. Wird das Spielen jemals wieder so sein wie zuvor?",
+    "label": "Neue Filme bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/geypzdXdx8LooxB691r3bhlrybB.jpg",
+    "trailer": "https://www.youtube.com/watch?v=GlHL_3smXSE",
+    "tmdb": "movie/1084244"
+   },
+   {
+    "title": "Kevin - Allein zu Haus",
+    "meta": "1990  ·  Film  ·  Komödie, Familie  ·  ★ 7,5",
+    "desc": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen. Doch leider verschlafen alle, und alles wird sehr hektisch und unübersichtlich, weil sie das Flugzeug nicht verpassen wollen. Irgendwo über dem Atlantik stellen sie fest, dass sie Kevin, den jüngsten Sohn der Familie, zu Hause vergessen haben. Und der muss nun alleine klar kommen, und das Haus gegen Einbrecher und böse Nachbarn verteidigen.",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8PuMnVXP1l0mDh5b7CeHESodMjT.jpg",
+    "trailer": "",
+    "tmdb": "movie/771"
+   },
+   {
+    "title": "Law & Order: Special Victims Unit",
+    "meta": "1999  ·  Serie  ·  Krimi, Drama  ·  ★ 8,0",
+    "desc": "Bei Polizei und Staatsanwaltschaft gelten Sexualverbrechen als besonders abscheulich. In New York City gehören die engagierten Detectives, die in diesen brutalen Fällen ermitteln, zur Sondereinheit für Sexualdelikte. Dies sind ihre Geschichten. Innerhalb der New Yorker Polizei gibt es eine Sondereinheit, die Special Victims Unit. Die Fälle, die das SVU untersucht, beschränken sich ausschließlich auf Sexualdelikte und Verbrechen an Kindern",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+    "trailer": "",
+    "tmdb": "tv/2734"
+   },
+   {
+    "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "meta": "2025  ·  Film  ·  Animation, Action  ·  ★ 8,8",
+    "desc": "Während die Mitglieder des Dämonentöter-Korps und die Hashira in Vorbereitung auf den bevorstehenden Kampf gegen die Dämonen ein gemeinsames Krafttrainingsprogramm, das Hashira-Training, absolvieren, taucht Muzan Kibutsuji in der Ubuyashiki-Villa auf. Da der Leiter des Dämonenkorps in Gefahr ist, eilen Tanjiro und die Hashira zum Hauptquartier, werden aber von Muzan Kibutsuji in einen tiefen Abstieg in einen mysteriösen Raum gestürzt. Das Ziel, in das Tanjiro und das Dämonentöter-Korps gestürzt sind, ist die Festung der Dämonen - die Unendlichkeitsburg. Und so ist das Schlachtfeld für die finale Schlacht zwischen dem Dämonentöterkorps und den Dämonen bereitet.",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/cqlahADJmDdqQvLAPuEYD6EKPAN.jpg",
+    "trailer": "",
+    "tmdb": "movie/1311031"
+   },
+   {
+    "title": "One Piece",
+    "meta": "1999  ·  Serie  ·  Action & Adventure, Komödie  ·  ★ 8,8",
+    "desc": "Wir schreiben das große Zeitalter der Piraten. Mit dem Tod des einstigen Piratenkönigs Gold Roger begann die Suche nach dem begehrten One Piece, dem größten Schatz der Welt. Diesen hatte Roger noch kurz vor seiner Hinrichtung versteckt. Seitdem ist die Grandline bevölkert von fiesen und miesen Gestalten, die nach Gold, Reichtum und Macht gieren. Nur einer ist irgendwie anders. Einst aß er von der Gum-Gum-Frucht, jetzt lässt er mit gummimäßigen Kräften und mordsmäßigem Appetit jeden Feind erzittern – hier kommt Ruffy, der künftige König der Piraten!",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
+    "trailer": "",
+    "tmdb": "tv/37854"
+   },
+   {
+    "title": "Spider-Man: No Way Home",
+    "meta": "2021  ·  Film  ·  Action, Abenteuer  ·  ★ 7,9",
+    "desc": "Peter Parker ist demaskiert und kann sein normales Leben nicht mehr von den hohen Einsätzen als Superheld trennen. Als er Doctor Strange um Hilfe bittet, wird die Lage noch gefährlicher und er muss entdecken, was es wirklich bedeutet, Spider-Man zu sein.",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/iNKf4D0AzOj9GLq8ZyG3WZaqibL.jpg",
+    "trailer": "",
+    "tmdb": "movie/634649"
+   },
+   {
+    "title": "Percy Jackson: Die Serie",
+    "meta": "2023  ·  Serie  ·  Action & Adventure, Sci-Fi & Fantasy  ·  ★ 7,3",
+    "desc": "Percy Jackson befindet sich auf einer gefährlichen Suche. Er muss vor Monstern fliehen, Götter überlisten und quer durch Amerika reisen, um Zeus' Herrscherblitz zurückzubringen und einen Krieg zu verhindern. Mit der Hilfe seiner Freunde Annabeth und Grover kommt Percy auf seiner Reise den Antworten näher, um zu verstehen wie er in eine Welt passt, in der er sich fehl am Platz fühlt, und wozu er bestimmt ist.",
+    "label": "Neue Folgen bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5Ldw6Gwprw6JPNKPSIUggWXg9l2.jpg",
+    "trailer": "https://www.youtube.com/watch?v=ANI52GvNvQE",
+    "tmdb": "tv/103540"
+   },
+   {
+    "title": "Das Ende der Sterne",
+    "meta": "2026  ·  Film  ·  Action, Thriller  ·  ★ 7,1",
+    "desc": "Nachdem die Weltbevölkerung von einer Pandemie heimgesucht wurde, lebt ein Mann ein einsames Dasein in einem Flugzeughangar in Colorado, zusammen mit seinem Hund und einem mürrischen Schützen, mit dem er sich angefreundet hat. Als er mit seiner alten Cessna fliegt, empfängt er eine mysteriöse Funkübertragung, die ihn dazu veranlasst, nach der Herkunft des Signals zu suchen.",
+    "label": "Neue Filme bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ipDrSOeDbJIUSf4XwpyV8BxzTQq.jpg",
+    "trailer": "https://www.youtube.com/watch?v=vk-5gFMrR-4",
+    "tmdb": "movie/1384216"
+   },
+   {
+    "title": "Marvel's The Avengers",
+    "meta": "2012  ·  Film  ·  Science Fiction, Action  ·  ★ 8,1",
+    "desc": "Nick Fury ist der Anführer der Organisation S.H.I.E.L.D., einer internationalen Friedensorganisation. Die Behörde ist ein Who's Who der Marvel Superhelden, mit Iron Man, Thor, Captain America, Hawkeye, dem Unglaublichen Hulk und Black Widow. Als die weltweite Sicherheit von Thors sinistrem Halbbruder Loki und seiner Schar bedroht wird, werden Nick Fury und sein Team all ihre Kräfte brauchen, um die Welt vor einer Katastrophe zu bewahren ...",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hGTqvK9WaI74szUDPMHXrrHfiH3.jpg",
+    "trailer": "",
+    "tmdb": "movie/24428"
+   },
+   {
+    "title": "Navy CIS",
+    "meta": "2003  ·  Serie  ·  Krimi, Drama  ·  ★ 7,6",
+    "desc": "Der Naval Crime Investigative Service wird dann gerufen, wenn Verbrechen begangen werden, die gegen den Uniform Code of Military Justice verstoßen und innerhalb der Navy stattfinden. Das Hauptquartier befindet sich in Washington D.C. und steht unter der Leitung von Special Agent Leroy Jethro Gibbs. Er selbst ist ein Veteran aus dem Irak-Krieg und hat mit moderner Technik wenig zu tun. Aus diesem Grund ermittelt er gemeinsam mit einem Elite-Team, bestehend aus dem Ballistik-Experten Tony DiNozzo, dem Technikspezialisten Tim McGee, der Forensikspezialistin Abby Sciuto sowie dem Gerichtsmediziner Ducky Mallard.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+    "trailer": "",
+    "tmdb": "tv/4614"
+   },
+   {
+    "title": "Der Herr der Ringe - Die Rückkehr des Königs",
+    "meta": "2003  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 8,5",
+    "desc": "Saurons Heer will Minas Tirith angreifen, die in Felsen errichtete Hauptstadt von Gondor. Angesichts der Bedrohlichkeit des feindlichen Heeres wiegt es umso schwerer, dass Gondors König fehlt und nur der schwächliche Truchsess Denethor über das einst mächtige Königreich wacht. Wird Aragorn die Kraft aufbringen, jene Aufgabe zu übernehmen, für die sein Schicksal ihn bestimmt hat? Während Gandalf verzweifelt versucht, die mutlosen Kämpfer von Gondor zu motivieren, sammelt Théoden die Krieger von Rohan, um am Kampf teilzunehmen. Aber obwohl sie tapfer und leidenschaftlich Widerstand leisten, haben die Streitkräfte der Menschen dem überwältigenden Ansturm der feindlichen Legionen gegen das Königreich kaum etwas entgegenzusetzen. Jeder Sieg fordert große Opfer. Trotz der starken Verluste stellen sich die Gefährten der größten Schlacht ihres Lebens - vereint durch ein einziges Ziel: Sauron muss so lange abgelenkt werden, bis Frodo den Ring vernichtet hat...",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uFjlP9U9UOZAzGB25HUtmlEpXbc.jpg",
+    "trailer": "",
+    "tmdb": "movie/122"
+   },
+   {
+    "title": "Chernobyl",
+    "meta": "2019  ·  Serie  ·  Drama  ·  ★ 8,7",
+    "desc": "Im April 1986 kommt es im ukrainischen Atommeiler Tschernobyl zu einer katastrophalen Kernschmelze. Feuerwehr und Ersthelfer geben alles, um den Unglücksort zu sichern und die Folgen des Ereignisses einzudämmen - doch diese sind weitreichend.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/VSo72IlEI8TUI8Z6NWgLcINjWT.jpg",
+    "trailer": "",
+    "tmdb": "tv/87108"
+   },
+   {
+    "title": "Iron Man",
+    "meta": "2008  ·  Film  ·  Action, Science Fiction  ·  ★ 7,7",
+    "desc": "Der Großindustrielle und Erfinder Tony Stark weiß zu leben: Als Milliardär liegen ihm die Frauen zu Füßen, er feiert Partys im Privatjet und verspielt Riesensummen im Casino, während seine Rüstungsfirma unter Obadiah Stane Rekordumsätze erzielt. Bei einem Waffentestlauf in Afghanistan wird er jedoch Opfer eines Bombenanschlags. Stark überlebt schwer verletzt und wird von einer Gruppe Aufständischer unter Führung des Warlords Raza dazu gezwungen, eine Superwaffe zu entwickeln. Es gelingt ihm jedoch, heimlich eine eiserne Schutzrüstung zu bauen, die ihn dank neuster Technologie zu Superkräften befähigt. Nach einer spektakulären Flucht zurück in die USA muss sich der Iron Man allerdings einem ersten übermächtigen Gegner stellen.",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wyEqQ7dvnYPR0z8M8ZDW5VSvRwZ.jpg",
+    "trailer": "",
+    "tmdb": "movie/1726"
+   },
+   {
+    "title": "Will Trent",
+    "meta": "2023  ·  Serie  ·  Krimi, Drama  ·  ★ 7,3",
+    "desc": "Will Trent, Special Agent des Georgia Bureau of Investigation (GBI), wurde unmittelbar nach seiner Geburt ausgesetzt und ist unter harten Umständen in Atlantas überfordertem Pflegesystem großgeworden. Jetzt ist Will Trent fest entschlossen, seine einzigartigen Fähigkeiten einzusetzen, um dafür zu sorgen, dass niemand so wie er im Stich gelassen wird – und er hat die höchste Aufklärungsrate im GBI.",
+    "label": "Neue Folgen bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vg8jFtWFbmpHmZjpfAwhQsKw0T0.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Iy9PoT19ujk",
+    "tmdb": "tv/208569"
+   },
+   {
+    "title": "Avatar: Fire and Ash",
+    "meta": "2025  ·  Film  ·  Science Fiction, Abenteuer  ·  ★ 7,6",
+    "desc": "Nach dem verheerenden Krieg gegen die RDA und dem Verlust ihres ältesten Sohnes sehen sich Jake Sully und Neytiri mit einer neuen Bedrohung auf Pandora konfrontiert: dem Aschvolk, einem gewalttätigen und machthungrigen Na'vi-Stamm unter der Führung des skrupellosen Varang. Jakes Familie muss in einem Konflikt, der sie an ihre emotionalen und physischen Grenzen bringt, um ihr Überleben und die Zukunft von Pandora kämpfen.",
+    "label": "Neue Filme bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nB8gjQdI6RPczGcJ5mzCgAdjdH8.jpg",
+    "trailer": "https://www.youtube.com/watch?v=xvGLuoScVso",
+    "tmdb": "movie/83533"
+   },
+   {
+    "title": "Avengers: Infinity War",
+    "meta": "2018  ·  Film  ·  Abenteuer, Action  ·  ★ 8,2",
+    "desc": "Der mächtige Titan Thanos  hat es sich zur Aufgabe gemacht das halbe Universum auszulöschen. Um diesen perfiden Plan Realität werden zu lassen, benötigt er allerdings zuerst alle sechs Infinity-Steine, die ihm in Verbindung mit einem speziell gefertigten Handschuh, gottgleiche Kräfte verleihen. Da sich unglücklicherweise auch auf der Erde zwei dieser Steine befinden, betraut er seine treu ergebene Black Order mit deren Beschaffung. Sowohl die Avengers, als auch die Guardians of the Galaxy und Thor erfahren jedoch von Thanos' Plänen und stellen sich dem Schurken entgegen. Doch mit einen derart mächtigen Gegner hatte es bisher keiner von ihnen zu tun...",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/lJGZlz0lGzd8nuplkkiLXG9yCbr.jpg",
+    "trailer": "",
+    "tmdb": "movie/299536"
+   },
+   {
+    "title": "Die Simpsons",
+    "meta": "1989  ·  Serie  ·  Animation, Komödie  ·  ★ 8,0",
+    "desc": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
+    "trailer": "",
+    "tmdb": "tv/456"
+   },
+   {
+    "title": "Fight Club",
+    "meta": "1999  ·  Film  ·  Drama, Thriller  ·  ★ 8,4",
+    "desc": "Ein Yuppie findet beim charismatischen Tyler Durden Unterschlupf, nachdem seine Wohnung in die Luft gejagt wird. Ein Gerangel zwischen den beiden entwickelt sich zu einer Schlägerei, die mit der Erkenntnis endet, dass man sich nach einer ordentlichen Portion Prügel einfach besser fühlt. Der \"Fight Club\" ist geboren. Immer mehr Männer versammeln sich, um sich zu schlagen - und gestärkt in den Alltag zu gehen. Wie ein Virus greift das Konzept um sich, doch für Tyler ist der Kampfverein nur die erste Stufe, um die USA in die Knie zu zwingen.",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5sLBZtBzmL9Xd5MdGyqymgM9kPY.jpg",
+    "trailer": "",
+    "tmdb": "movie/550"
+   },
+   {
+    "title": "X-Men '97",
+    "meta": "2024  ·  Serie  ·  Animation, Action & Adventure  ·  ★ 8,7",
+    "desc": "\"X-Men '97\" ist eine Zeitreise in die legendären 1990er Jahre, in der die X-Men, eine Gruppe Mutanten, ihre erstaunlichen Kräfte zum Schutz einer Welt einsetzen, von der sie gehasst und gefürchtet werden. Ihnen steht eine nie dagewesene Herausforderung bevor, als sie sich einer unerwarteten und gefährlichen neuen Zukunft stellen müssen.",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
+    "trailer": "",
+    "tmdb": "tv/138502"
+   },
+   {
+    "title": "The Fantastic 4: First Steps",
+    "meta": "2025  ·  Film  ·  Science Fiction, Abenteuer  ·  ★ 6,9",
+    "desc": "Reed Richards aka Mister Fantastic, Sue Storm aka Invisible Woman, Johnny Storm aka Human Torch und Ben Grimm aka The Thing sind allesamt als Superhelden mit außergewöhnlichen Kräften ausgestattet und gewissermaßen eine große Familie. Doch genau diese Familienbande wird auf ihre bisher größte Probe gestellt, als der mysteriöse Weltraumgott Galactus auf den Plan tritt, der es auf die Erde abgesehen hat. Partner in Crime von Galactus ist dabei Silver Surfer, die ihm dabei helfen soll, dem Planeten und allem Leben darauf den Garaus zu machen. Darüber hinaus werden die Fantastic Four auch mit sich selbst und den Differenzen untereinander konfrontiert. Die müssen natürlich erst mal überwunden werden, bevor die fantastische Familie Galactus und Silver Surfer wirklich geschlossen entgegentreten kann.",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qerflS8AU23XopttgDFBsbe1L0D.jpg",
+    "trailer": "",
+    "tmdb": "movie/617126"
+   },
+   {
+    "title": "Mission: Yozakura Family",
+    "meta": "2024  ·  Serie  ·  Animation, Komödie  ·  ★ 7,5",
+    "desc": "Nach dem tragischen Verlust seiner Familie findet der extrem schüchterne Oberschüler Taiyo Asano einzig bei seiner Kindheitsfreundin Mutsumi Yozakura Halt. Als sich herausstellt, dass sie das Oberhaupt einer berühmten Spionage-Familie mit außergewöhnlichen Fähigkeiten ist und ihr überfürsorglicher Bruder Kyoichiro ihm nach dem Leben trachtet, bleibt Taiyo nur ein ungewöhnlicher Ausweg: Er muss Mutsumi heiraten und selbst zum Meisterspion ausgebildet werden. Inmitten von mörderischem Training und gefährlichen Feinden versucht der junge Ehemann fortan, sein Leben zu meistern und seine Frau zu beschützen.",
+    "label": "Neue Folgen bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/glBNKxn7UfZ2bwXfvwGgsbs9yIT.jpg",
+    "trailer": "",
+    "tmdb": "tv/216467"
+   },
+   {
+    "title": "Star Wars: The Mandalorian and Grogu",
+    "meta": "2026  ·  Film  ·  Action, Abenteuer  ·  ★ 7,4",
+    "desc": "Das böse Imperium ist gefallen, doch imperiale Kriegsherren sind weiterhin über die Galaxis verstreut. Die junge Neue Republik arbeitet daran, alles zu schützen, wofür die Rebellion gekämpft hat, und hat sich dazu die Hilfe des legendären mandalorianischen Kopfgeldjägers Din Djarin und seines jungen Lehrlings Grogu gesichert.",
+    "label": "Neue Filme bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/3VhTRgqH6YY33Enx8iRi7bCkWWX.jpg",
+    "trailer": "",
+    "tmdb": "movie/1228710"
+   },
+   {
+    "title": "Avengers: Endgame",
+    "meta": "2019  ·  Film  ·  Abenteuer, Science Fiction  ·  ★ 8,2",
+    "desc": "Thanos hat also tatsächlich Wort gehalten, seinen Plan in die Tat umgesetzt und die Hälfte allen Lebens im Universum ausgelöscht. Die Avengers? Machtlos. Iron Man und Nebula sitzen auf dem Planeten Titan fest, während auf der Erde absolutes Chaos herrscht. Doch dann finden Captain America und die anderen überlebenden Helden auf der Erde heraus, dass Nick Fury vor den verheerenden Ereignissen gerade noch ein Notsignal absetzen konnte, um Verstärkung auf den Plan zu rufen. Die Superhelden-Gemeinschaft bekommt mit Captain Marvel kurzerhand tatkräftige Unterstützung im Kampf gegen ihren vermeintlich übermächtigen Widersacher. Und dann ist da auch noch Ant-Man, der wie aus dem Nichts auftaucht und sich der Truppe erneut anschließt, um die ganze Sache womöglich doch noch zu einem guten Ende zu bringen …",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ibO8Pj0aA1nwj3Q9FMpMcYZkdCA.jpg",
+    "trailer": "",
+    "tmdb": "movie/299534"
+   },
+   {
+    "title": "The Walking Dead",
+    "meta": "2010  ·  Serie  ·  Action & Adventure, Drama  ·  ★ 8,1",
+    "desc": "Nach einer weltweiten Zombie-Apokalypse sucht eine Gruppe Überlebender, unter Führung des Sheriffs Rick Grimes, nach einer dauerhaften und vor allem sicheren Bleibe. Dabei stellen die fast überall präsenten Untoten eine permanent vorhandene Bedrohung dar, die jederzeit ohne Vorwarnung zuschlagen kann.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7J5sJONPZuyNH9SuLYi4XvVUujk.jpg",
+    "trailer": "",
+    "tmdb": "tv/1402"
+   },
+   {
+    "title": "Der Herr der Ringe - Die zwei Türme",
+    "meta": "2002  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 8,4",
+    "desc": "Der Weg der Gefährten hat sich geteilt. Ringträger Frodo und sein treuer Begleiter Sam treffen in den Bergen von Emyn Muil auf Gollum, dem einst Bilbo Beutlin den Einen Ring wegnahm. Gollums Versuch, den mächtigen Ring von Frodo zu stehlen, misslingt, doch die Hobbits bringen es nicht übers Herz, die Kreatur zu töten. Stattdessen soll Gollum die beiden nach Mordor an die Pforten von Barad-Dûr, Saurons Festung, führen, wo Frodo den Ring vernichten will. Währenddessen folgen Aragorn, Elben-Bogenschütze Legolas und Zwerg Gimli den Spuren der von Orks verschleppten Hobbits. Im Menschenkönigreich Rohan ersuchen sie Unterstützung. Doch König Theoden steht unter einem tödlichen Bann Saurons. Erst als Gandalf als wiedergeborener weißer Zauberer zurückkehrt, wendet sich das Blatt. Er befreit Theoden von dem Fluch und bringt die Menschen von Rohan hinter sich. Unterdessen rückt Saurons Verbündeter Saruman mit einer 10.000 Mann starken Armee von Uruk-hais in RIchtung der Menschenstadt vor...",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/tgBCeAjPwXeUaf8LsRL0LzBIcdR.jpg",
+    "trailer": "",
+    "tmdb": "movie/121"
+   },
+   {
+    "title": "Willkommen im Haus der Eulen",
+    "meta": "2020  ·  Serie  ·  Animation, Action & Adventure  ·  ★ 8,7",
+    "desc": "Luz ist eine Teenagerin, als solche natürlich vollkommen von sich überzeugt und ihr Lebensziel ist klar: sie will eine Hexe werden! Als sie durch ein Portal in eine magische Welt gerät, kommt sie ihrem Wunsch ein gutes Stück näher. Sie freundet sich mit der rebellischen Magierin Eda und dem kleinen Krieger King an und macht sich daran, trotz des Fehlen jeglicher magischer Kräfte ihrerseits, eine waschechte Hexe zu werden …",
+    "label": "Bestbewertete Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/bGqKaVROpz7pWUNuBxgU8hbcXYn.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ohqQl3L8lCF0L6HnEnWRmOpkB38.jpg",
+    "trailer": "",
+    "tmdb": "tv/92685"
+   },
+   {
+    "title": "Deadpool & Wolverine",
+    "meta": "2024  ·  Film  ·  Action, Komödie  ·  ★ 7,6",
+    "desc": "Seit Jahren träumt Deadpool davon, ein Avenger zu werden – und nun bietet ihm der zwielichtige TVA-Agent Mr. Paradox an, in die heilige Zeitlinie zu wechseln, um dort Teil des MCU zu sein. Doch dafür muss der vorlaute Söldner ein großes Opfer bringen: Seine Welt wird ausgelöscht. Weil Deadpool dies nicht zulassen will, schickt Mr. Paradox ihn und eine von Deadpool rekrutierte, abgehalfterte Variante von Wolverine in die Leere – die große Müllhalde aller Universen. Dort hat die finstere Cassandra Nova ein Schreckens-Regime errichtet. Deadpool ist klar: Will er seine Welt, all seine Freunde und seine große Liebe Vanessa retten, muss er an ihr vorbei und auch Mr. Paradox aufhalten. Doch dazu muss er erst einmal den verbitterten Wolverine überzeugen, ihm zu helfen …",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/chDpMyvXNDFMhg3yUknITnGUCUk.jpg",
+    "trailer": "",
+    "tmdb": "movie/533535"
+   },
+   {
+    "title": "BEYBLADE X",
+    "meta": "2023  ·  Serie  ·  Animation, Action & Adventure  ·  ★ 7,1",
+    "desc": "Über Xenon City erhebt sich der X, ein riesiger Turm, an dem sich hoffnungsvolle Blader versammeln, um Profis zu werden und ihren Weg an die Spitze zu erkämpfen. Nachdem sich sein Amateurteam aufgelöst hat, bleibt Robin nichts anderes übrig, als sich dem mysteriösen Blader X anzuschließen, der glaubt, dass es beim Blading nur um Spaß geht. Wer ist Blader X? Warum trägt er eine Maske? Und geht es beim Blading wirklich nur darum, Spaß zu haben?",
+    "label": "Neue Folgen bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
+    "trailer": "",
+    "tmdb": "tv/226688"
+   },
+   {
+    "title": "Hoppers",
+    "meta": "2026  ·  Film  ·  Animation, Abenteuer  ·  ★ 8,1",
+    "desc": "Die Tierliebhaberin Mabel nutzt eine neuartige Technologie, um ihr Bewusstsein in einen täuschend echt aussehenden Biberroboter zu übertragen und so direkt mit der Tierwelt zu kommunizieren. Dabei entdeckt sie ungeahnte Geheimnisse und schließt Freundschaft mit dem charismatischen König George. Als der schleimige Bürgermeister Jerry Generazzo jedoch zur Bedrohung für den Lebensraum wird, muss Mabel das gesamte Tierreich vereinen, um sich der menschlichen Gefahr entgegenzustellen.",
+    "label": "Neue Filme bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nyTJIwOVWok3fuJypPMziHcFCA2.jpg",
+    "trailer": "",
+    "tmdb": "movie/1327819"
+   },
+   {
+    "title": "Der Herr der Ringe - Die Gefährten",
+    "meta": "2001  ·  Film  ·  Abenteuer, Fantasy  ·  ★ 8,5",
+    "desc": "Dem Hobbit Bilbo Beutlin fällt zufällig ein machtvoller Ring in die kleinen Hände. Dieses Schmuckstück erlaubte es dem finsteren Herrscher Sauron einst, die Welt zu unterjochen. Der Ring schien über Jahrhunderte verloren, bis Bilbo ihn an sich nahm und seinen „Schatz“ sechzig Jahre lang bewahrte. An seinem 111. Geburtstag gibt er ihn schweren Herzens an seinen Neffen Frodo weiter und verlässt seine Heimat Mittelerde. Für den jungen Hobbit Frodo wird der Ring jedoch zur schweren Bürde. Der böse Geist Saurons, der in dem „Einen“ gefangen ist, wird immer stärker. Frodo bleibt nur eine Möglichkeit: Er muss ihn vernichten. Allerdings ist das nicht gerade einfach. Nur in den ewigen Feuern des Schicksalsberges im Lande Mordor, wo der Ring geschmiedet wurde, kann er auch vernichtet werden. Doch bis dahin muss Frodo an der Seite des Zauberers Gandalf und seiner Gefährten durch Feindesland ziehen, immer verfolgt von Saurons Lakaien …",
+    "label": "Gerade angesagt",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/k6lw7hhaMDzJ170bfZfBbnipxcW.jpg",
+    "trailer": "",
+    "tmdb": "movie/120"
+   },
+   {
+    "title": "Sturm der Liebe",
+    "meta": "2005  ·  Serie  ·  Drama, Soap  ·  ★ 6,0",
+    "desc": "Die Telenovela erzählt in mehreren, miteinander verwobenen Handlungsfäden Beziehungsgeschichten rund um das Fünf-Sterne-Hotel Fürstenhof und um die Liebe. Die Handlung ist in der fiktiven Gemeinde Bichlheim im oberbayerischen Landkreis Bad Tölz-Wolfratshausen angesiedelt.",
+    "label": "Beliebte Serien",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/kGxPVyra9Lvf5tPmTXnMEBpwOip.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/jfFNydakwvbeACEwSd2Gh8UWtba.jpg",
+    "trailer": "",
+    "tmdb": "tv/45789"
+   },
+   {
+    "title": "Spider-Man: A New Universe",
+    "meta": "2018  ·  Film  ·  Animation, Action  ·  ★ 8,4",
+    "desc": "Miles Morales wurde von einer genetisch veränderten Spinne gebissen. Das macht ihn schnell zum neuen Spider-Man mit den bekannten Fähigkeiten. Aber Miles ist ein Teenager ohne Ahnung von der verantwortungsvollen Nutzung seiner eigenen Kräfte. Doch Hilfe naht, denn durch eine scheinbar zufällig auftretende Verkettung mehrerer Paralleluniversen trifft Miles auf Spider-Man aka Peter Parker und dieser unterweist ihn in den neuen Superkräften und überträgt ihm Verantwortung. Während beide einen Reifeprozess durchmachen, der eine als Schüler, der andere als Lehrer, treffen immer mehr Superhelden mit ähnlichen Kräften ein - ihre bösen Gegenspieler aber auch ...",
+    "label": "Bestbewertete Filme",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vOpV6HrtAkNQxCWAgtU4NmQ1KPe.jpg",
+    "trailer": "",
+    "tmdb": "movie/324857"
+   },
+   {
+    "title": "Die Tribute von Panem – Catching Fire",
+    "meta": "2013  ·  Film  ·  Abenteuer, Action  ·  ★ 7,4",
+    "desc": "Katniss Everdeen hat nach den Ereignissen des ersten Teils den Zorn von Präsident Snow auf sich gezogen. Um sie endgültig auszuschalten wird sie gemeinsam mit Peeta Mellark anlässlich der 75. Hungerspiele (auch Quarter Quell genannt) gezwungen, abermals gegeneinander anzutreten. Sie müssen dabei gegen andere ehemalige Gewinner der Hungerspiele um ihr Überleben kämpfen. Katniss weiß, dass diesmal nicht nur ihr Leben, sondern auch die Sicherheit ihrer Familie auf dem Spiel steht, denn eine erneute Blamage wird Präsident Snow nicht dulden. Auch außerhalb der Arena hat Katniss Aufbegehren gegen die blutigen Regeln dieses Turniers Wirkung gezeigt. Immer mehr Menschen verweigern sich den Befehlen der totalitären Regierung und erblicken in Katniss das Symbol ihres gemeinsamen Widerstandes. Der Keim der Revolution ist gesät und Katniss’ Mocking Jay ist ihr gemeinsames Erkennungszeichen.",
+    "label": "Heute empfohlen: Action",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/goLUaKDwTip1fikpCHDA6oCIfkV.jpg",
+    "trailer": "",
+    "tmdb": "movie/101299"
+   },
+   {
+    "title": "High Potential",
+    "meta": "2024  ·  Serie  ·  Drama, Krimi  ·  ★ 8,2",
+    "desc": "Die scharfsinnige und unorthodoxe Art einer alleinerziehenden Mutter mit außergewöhnlichem kriminalistischen Talent, Verbrechen zu lösen, führt zu einer ungewöhnlichen und unschlagbaren Zusammenarbeit mit einem überkorrekten, erfahrenen Detective.",
+    "label": "Neue Folgen bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/yVP12H81dwaay5B7GVqgO893q2c.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/xCtaUDBUP1iKqtoqpHfeH1T2pWF.jpg",
+    "trailer": "",
+    "tmdb": "tv/226637"
+   },
+   {
+    "title": "Gregs Tagebuch zu Weihnachten: Und tschüss",
+    "meta": "2026  ·  Film  ·  Animation, Komödie  ·  ★ 6,5",
+    "desc": "Greg Heffley (Stimme im Original: Jacob Isaac Peterson) und seine Familie verlassen angesichts des einsetzenden kalten Wetters und des normalerweise drohenden Weihnachtsstresses kurzerhand die Stadt. Zusammen entfliehen sie auf eben jene tropische Insel, auf der Susan und Frank einst ihre Flitterwochen verbracht hatten. Auf der Isla de Corales hoffen die Eltern, die dringend nötige Ruhe und Erholung zu finden und ein paar Tage im Paradies dürften nicht nur ihnen, sondern auch Greg und seinen Brüdern Rodrick und Manny guttun. Doch schon bald müssen die Heffleys feststellen, dass das Paradies nicht ganz so traumhaft ist, wie sie es sich erhofft hatten.",
+    "label": "Neue Filme bei Disney+",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/9BstJByWVUZNFbu32wzk3fCVgYV.jpg",
+    "trailer": "",
+    "tmdb": "movie/1519780"
+   }
+  ]
+ },
+ "kino": {
+  "label": "Kino",
+  "source": "Daten: TMDB",
+  "items": [
+   {
+    "title": "2 Aile Arasında",
+    "meta": "2026  ·  Film  ·  Komödie  ·  ★ 7,8",
+    "desc": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+    "trailer": "https://www.youtube.com/watch?v=lQL4U6OQ6ck",
+    "tmdb": "movie/1301248"
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "meta": "2026  ·  Film  ·  Science Fiction, Action  ·  ★ 7,2",
+    "desc": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+    "trailer": "https://www.youtube.com/watch?v=4nHEbnIUEHg",
+    "tmdb": "movie/1003596"
+   },
+   {
+    "title": "Die Tribute von Panem: Sunrise on the Reaping",
+    "meta": "2026  ·  Film  ·  Science Fiction, Action  ·  ★ 7,6",
+    "desc": "Kehren Sie in die Welt von Panem zurück – 24 Jahre vor den Ereignissen von „Die Tribute von Panem“ –, beginnend am Morgen der Ernte für die 50. Hungerspiele, auch bekannt als das zweite Jubel-Jubiläum.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/xiCHNyV8SmZ3tm8JqZp1lQOBj5Q.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Lk9nOAKNxgE",
+    "tmdb": "movie/1300968"
+   },
+   {
+    "title": "How to Rob a Bank",
+    "meta": "2026  ·  Film  ·  Action, Krimi  ·  ★ 6,4",
+    "desc": "Eine Gruppe junger Outlaws streamt ihre riskanten Raubüberfälle live ins Netz. Dabei ahnen sie nicht, dass sie aufgrund ihres wachsenden viralen Ruhmes ins Visier eines erfahrenen FBI-Agenten und einer brillanten Softwareentwicklerin geraten sind. Obwohl das ungleiche Duo ihnen immer näherkommt, geht die Bande bis an ihre Grenzen und setzt für ihre Überzeugungen – und ihren bisher ehrgeizigsten Raubüberfall – alles aufs Spiel.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/lYjk2FCvKvem0xyuYx3mYb3Ypni.jpg",
+    "trailer": "https://www.youtube.com/watch?v=whnGjqbpZlw",
+    "tmdb": "movie/1437511"
+   },
+   {
+    "title": "Wildwood",
+    "meta": "2026  ·  Film  ·  Animation, Abenteuer  ·  ★ 8,3",
+    "desc": "Nachdem ihr kleiner Bruder von einem Schwarm Krähen entführt worden ist, begibt sich die 12-jährige Prue auf eine abenteuerliche Rettungsmission in die „Undurchdringliche Wildnis“ – einen verzauberten Wald, der sich am Rande von Portland, Oregon, verbirgt. Gemeinsam mit ihrem tollpatschigen Mitschüler Curtis betritt sie eine Welt voller sprechender Tiere, Magie und uralter Mächte. Als die beiden in einen Konflikt geraten, der das Gleichgewicht des Waldes bedroht, entdeckt Prue eine innere Stärke, von der sie niemals geahnt hätte, dass sie in ihr steckt. Wenn sie ihren Bruder retten und das Schicksal von Wildwood verändern will, muss sie alles aufs Spiel setzen.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/n1lKMFR5iun2GUvS3kkLjRdPGAa.jpg",
+    "trailer": "",
+    "tmdb": "movie/791523"
+   },
+   {
+    "title": "You Can See Everything",
+    "meta": "2026  ·  Film  ·  Dokumentarfilm  ·  ★ 8,3",
+    "desc": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7fih2yJFDC9lABbjw44EUjVEkGJ.jpg",
+    "trailer": "",
+    "tmdb": "movie/1765072"
+   },
+   {
+    "title": "Wie verhext",
+    "meta": "2026  ·  Film  ·  Animation, Abenteuer  ·  ★ 6,4",
+    "desc": "Die impulsive, unkonventionelle Teenagerin Billie entdeckt geheime magische Kräfte. Als sie diese versehentlich freisetzt, wird sie aus ihrem beschaulichen Vorstadtleben in ein spektakuläres Abenteuer katapultiert, das sie in das riesige Reich Hex führt. Billie schließt sich widerwillig mit ihrer vorsichtigen Mutter Alice zusammen und gemeinsam decken sie Familiengeheimnisse auf, die die Welt der Hexen für immer verändern könnten.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+    "trailer": "",
+    "tmdb": "movie/1538497"
+   },
+   {
+    "title": "Ramayana: Rise of a Legend",
+    "meta": "2026  ·  Film  ·  Action, Abenteuer  ·  ★ 7,4",
+    "desc": "In einem Zeitalter der Götter und Könige hängt das Schicksal der Welten am seidenen Faden. Rama, ein Prinz, dessen Leben von Pflicht, Selbstlosigkeit und unerschütterlicher Rechtschaffenheit bestimmt wird, muss sich dem unsterblichen Ravana stellen, getrieben von Stolz und Rache und mächtig genug den Kosmos zu zerstören.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/gDiqnP9G9lO3ciafEMVEjvzAXKN.jpg",
+    "trailer": "",
+    "tmdb": "movie/656908"
+   },
+   {
+    "title": "Godzilla Minus Zero",
+    "meta": "2026  ·  Film  ·  Science Fiction, Horror  ·  ★ 7,6",
+    "desc": "Der Krieg hat Japan auf Null reduziert, und Godzilla hat es ins Minus gestürzt. Zwei Jahre sind seitdem vergangen und das Land kämpft immer noch immer verzweifelt darum, sich wieder zu erholen und endlich in den normalen Alltag zurückzufinden. Gerade als es der Menschheit gelang, an einem hart erkämpften Frieden festzuhalten, schlägt eine neue Bedrohung zu und vernichtet die Hoffnung im Handumdrehen. Ein drittes Mal wird es nicht geben. Hier endet alles.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hZviv9gguqHGw4GK8gS5d5bDhA4.jpg",
+    "trailer": "",
+    "tmdb": "movie/1381071"
+   },
+   {
+    "title": "Violent Night - Eine Tödliche Bescherung",
+    "meta": "2026  ·  Film  ·  Action, Komödie  ·  ★ 6,7",
+    "desc": "Ausgerechnet Santa Claus vergisst die Bedeutung der wahren Weihnacht und landet somit auf der Liste der Unartigen. Seiner Magie beraubt, muss er einer quirligen Gruppe von Shopping-Center-Mitarbeitern helfen, sich gegen brutale Gangster zu behaupten. Unterstützt von Mrs. Claus und bewaffnet mit dem Skull Crusher, garantiert er den Gangstern und ihrem Anführer Mason eine tödliche Bescherung.",
+    "label": "Jetzt im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/AdhwnpF27Kdj3v051A4AFmkpVbj.jpg",
+    "trailer": "",
+    "tmdb": "movie/1078446"
+   },
+   {
+    "title": "Dune: Part Three",
+    "meta": "Kinostart 17. Dezember  ·  2026  ·  Film  ·  Science Fiction, Abenteuer  ·  ★ 5,1",
+    "desc": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+    "label": "Bald im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
+    "trailer": "https://www.youtube.com/watch?v=TIKkCdEuk-Y",
+    "tmdb": "movie/1170608"
+   },
+   {
+    "title": "Jumanji: Open World",
+    "meta": "Kinostart 23. Dezember  ·  2026  ·  Film  ·  Abenteuer, Komödie",
+    "desc": "An Weihnachten kehren Dwayne Johnson, Jack Black, Kevin Hart und Karen Gillan zurück in JUMANJI: OPEN WORLD, dem urkomischen letzten Teil der weltweit extrem erfolgreichen Action-Abenteuer-Trilogie. Unsere Helden sind den gefährlichen Dschungelwelten von Jumanji bereits zuvor entkommen, doch diesmal bricht Jumanji aus seiner Konsole aus und entfesselt sein Chaos in unserer Welt.",
+    "label": "Bald im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vUe0iqxOCxZ5SJmr5G7zaK3P36l.jpg",
+    "trailer": "https://www.youtube.com/watch?v=1y9vp9GLoYU",
+    "tmdb": "movie/1260649"
+   },
+   {
+    "title": "Angry Birds 3 - Der Film",
+    "meta": "Kinostart 23. Dezember  ·  2026  ·  Film  ·  Abenteuer, Animation",
+    "desc": "Red steht vor seiner bisher größten Herausforderung: das Vaterdasein zu überstehen – und gleichzeitig die Welt zu retten.",
+    "label": "Bald im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+    "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+    "tmdb": "movie/1300926"
+   },
+   {
+    "title": "Coward",
+    "meta": "Kinostart 31. Dezember  ·  2026  ·  Film  ·  Drama, Liebesfilm  ·  ★ 7,5",
+    "desc": "Während sich der Erste Weltkrieg immer weiter hinzieht, brennt Pierre, ein neu an der Front eingetroffener Soldat, darauf, sich zu beweisen. Hinter den Linien begegnet er Francis, der seine Kameraden mit einer Theaterrevue aufheitern will. Während die Gewalt unvermindert anhält, suchen beide Männer nach Wegen, der Brutalität des Krieges zu entkommen – und sei es nur für einen Augenblick.",
+    "label": "Bald im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/xGiQYHSBXVlMqCdhEoSBjcMUWex.jpg",
+    "trailer": "",
+    "tmdb": "movie/1437981"
+   },
+   {
+    "title": "किंग",
+    "meta": "Kinostart 24. Dezember  ·  2026  ·  Film  ·  Action, Thriller",
+    "desc": "Mentor und Schüler begeben sich auf eine gefährliche Reise, auf der sie ihre Überlebensfähigkeiten angesichts überwältigender Widrigkeiten und einer gnadenlosen Umgebung bis an ihre Grenzen ausreizen.",
+    "label": "Bald im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/mjiDUz5idO9LrJC40JphKmSqjfF.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
+    "trailer": "",
+    "tmdb": "movie/1145110"
+   },
+   {
+    "title": "Nur geträumt",
+    "meta": "Kinostart 17. Dezember  ·  2026  ·  Film  ·  Komödie, Drama  ·  ★ 7,2",
+    "desc": "1985, ein Vorort von Paris: Der fast 13-jährige Vincent steckt mitten im ganz normalen Familienwahnsinn. Während die Mutter von einer Karriere träumt, aber nur zum Kaffeekochen abgestellt wird, sein arbeitsloser Vater den allzu hilfsbereiten Nachbarn argwöhnisch beäugt und der große Bruder heimlich mit Mixtapes handelt, erlebt Vincent die bittersüßen Qualen der ersten Liebe. Derweil setzen seine besten Freunde alles daran, einen nicht jugendfreien Film aus der Videothek zu schmuggeln. Im Trubel familiärer Dauerkonflikte und pubertärer Gefühlsstürme stellt sich Vincent den großen Fragen des Lebens und muss erkennen: Auch die Erwachsenen haben längst nicht auf alles eine Antwort.",
+    "label": "Bald im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/l1fhfzNclQcp4oBz550KMY0CTre.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+    "trailer": "",
+    "tmdb": "movie/1404684"
+   },
+   {
+    "title": "Everest: The Other Side",
+    "meta": "Kinostart 6. Januar  ·  2027  ·  Film  ·  Dokumentarfilm  ·  ★ 6,3",
+    "desc": "",
+    "label": "Bald im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+    "trailer": "",
+    "tmdb": "movie/1603262"
+   },
+   {
+    "title": "The Miracle Club",
+    "meta": "Kinostart 17. Dezember  ·  2026  ·  Film  ·  Komödie, Drama  ·  ★ 6,3",
+    "desc": "Für die Freundinnen Lily (Maggie Smith), Eileen (Kathy Bates) und Dolly (Agnes O’Casey) geht ein lang gehegter Traum in Erfüllung. Sie gewinnen eine Reise ins französische Lourdes, den weltberühmten Wallfahrtsort, an dem jedes Jahr Millionen Menschen auf ein Wunder hoffen. Gemeinsam machen sich die drei Frauen voller Erwartungen und Hoffnungen auf den Weg.  Doch als sich ihnen Chrissie anschließt, die nach vielen Jahren in ihre alte Heimat zurückgekehrt ist, kommen plötzlich Erinnerungen und Gefühle ans Licht, die längst vergessen schienen. Zwischen kleinen Reibereien, großen Lebensfragen und unerwartet komischen Momenten wird die Reise für die vier Frauen zu einer berührenden Begegnung mit ihrer Vergangenheit und mit der Erkenntnis, dass die größten Wunder manchmal dort geschehen, wo man sie am wenigsten erwartet. THE MIRACLE CLUB ist eine warmherzige, liebevoll erzählte und wunderbar menschliche Komödie über Freundschaft, Vergebung und die Kraft, noch einmal neu anzufangen.",
+    "label": "Bald im Kino",
+    "images": [
+     "https://image.tmdb.org/t/p/w1280/bWmMLl3codxRsykbkmXcmjrmy4c.jpg"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/aCOcim5uDGYRXdf7n3cokE2ht1I.jpg",
+    "trailer": "",
+    "tmdb": "movie/830721"
+   }
+  ]
+ },
+ "youtube_trends": {
+  "label": "Trends in Deutschland",
+  "source": "Quelle: YouTube",
+  "items": [
+   {
+    "title": "Bantu Nation - BLACK (Remix) (Official Video)",
+    "meta": "Bantu Nation ",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/_zbLT93y7gg/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/_zbLT93y7gg/sddefault.jpg",
+     "https://i.ytimg.com/vi/_zbLT93y7gg/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=_zbLT93y7gg"
+   },
+   {
+    "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+    "meta": "IGN",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/-98iY1V__Dk/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/-98iY1V__Dk/sddefault.jpg",
+     "https://i.ytimg.com/vi/-98iY1V__Dk/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=-98iY1V__Dk"
+   },
+   {
+    "title": "18 KARAT - YAKARYDISS",
+    "meta": "SupremosTV",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/_MkZ6JGw0vg/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/_MkZ6JGw0vg/sddefault.jpg",
+     "https://i.ytimg.com/vi/_MkZ6JGw0vg/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=_MkZ6JGw0vg"
+   },
+   {
+    "title": "10,000 Minecraft Player War: END vs NETHER",
+    "meta": "Spoke",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/FZcTjE_PdBU/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/FZcTjE_PdBU/sddefault.jpg",
+     "https://i.ytimg.com/vi/FZcTjE_PdBU/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=FZcTjE_PdBU"
+   },
+   {
+    "title": "Sasy - Zakaria (Official Video) | ساسی - زکریا",
+    "meta": "Radio Javan",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/Yu07sT2aH-c/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/Yu07sT2aH-c/sddefault.jpg",
+     "https://i.ytimg.com/vi/Yu07sT2aH-c/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=Yu07sT2aH-c"
+   },
+   {
+    "title": "The Best Game Awards 2026 Trailers",
+    "meta": "GameSpot",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/OtEpPJTBTVQ/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/OtEpPJTBTVQ/sddefault.jpg",
+     "https://i.ytimg.com/vi/OtEpPJTBTVQ/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=OtEpPJTBTVQ"
+   },
+   {
+    "title": "😍😱GOLD PYRAMIDEN BAU in REKORD ZEIT! - Packen wir die TOP 100? - Trymacs",
+    "meta": "Trymacs",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/KZdg5qPQbHI/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/KZdg5qPQbHI/sddefault.jpg",
+     "https://i.ytimg.com/vi/KZdg5qPQbHI/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=KZdg5qPQbHI"
+   },
+   {
+    "title": "Durim Malaj - SOFRA (Official Music Video)",
+    "meta": "Durim Malaj",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/h2gtaZXMcSE/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/h2gtaZXMcSE/sddefault.jpg",
+     "https://i.ytimg.com/vi/h2gtaZXMcSE/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=h2gtaZXMcSE"
+   },
+   {
+    "title": "THE GAME AWARDS 2026: Official 4K60 Livestream (The Weeknd, The Witcher 4, Lady Gaga + More)",
+    "meta": "thegameawards",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/2BzzL39yxYU/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/2BzzL39yxYU/sddefault.jpg",
+     "https://i.ytimg.com/vi/2BzzL39yxYU/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=2BzzL39yxYU"
+   },
+   {
+    "title": "Ich habe mein GANZES Haus überflutet in Roblox..",
+    "meta": "LumeXx",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/lJmJdPxmOPo/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/lJmJdPxmOPo/sddefault.jpg",
+     "https://i.ytimg.com/vi/lJmJdPxmOPo/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=lJmJdPxmOPo"
+   },
+   {
+    "title": "Neues BioShock, KotOR und The Witcher 4 | Alle Highlights von den Game Awards 2026",
+    "meta": "PC Games",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/uzWv194d5Mc/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/uzWv194d5Mc/sddefault.jpg",
+     "https://i.ytimg.com/vi/uzWv194d5Mc/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=uzWv194d5Mc"
+   },
+   {
+    "title": "New Gotham Chess Bot (It's Terrifying)",
+    "meta": "GothamChess",
+    "desc": "",
+    "label": "Trends in Deutschland",
+    "images": [
+     "https://i.ytimg.com/vi/R_DbzVz_1bo/maxresdefault.jpg",
+     "https://i.ytimg.com/vi/R_DbzVz_1bo/sddefault.jpg",
+     "https://i.ytimg.com/vi/R_DbzVz_1bo/hqdefault.jpg"
+    ],
+    "link": "https://www.youtube.com/watch?v=R_DbzVz_1bo"
+   }
+  ]
+ },
+ "twitch": {
+  "label": "Jetzt live",
+  "source": "Quelle: Twitch",
+  "items": [
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "HandOfBlood",
+    "meta": "LIVE  ·  Path of Exile 2  ·  9.326 Zuschauer",
+    "desc": "⚔️ POE 2 RELEASE LAN | !Drops !FRITZ! #Werbung ⚔️",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_handofblood-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/handofblood"
+   },
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "metashi12",
+    "meta": "LIVE  ·  World of Warcraft  ·  7.445 Zuschauer",
+    "desc": "[DROPS] 🔴 BIG RAID DAY NOW! | !rested | !Holy | !PoE2 | !wolt | !More | !prepmymeal | !TB | #Werbung",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_metashi12-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/metashi12"
+   },
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "ronnyberger",
+    "meta": "LIVE  ·  IRL  ·  2.967 Zuschauer",
+    "desc": "KICKBOXEN - WER KANN LÄNGER WACH BLEIBEN? | !info !emp",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_ronnyberger-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/ronnyberger"
+   },
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "GTimeTV",
+    "meta": "LIVE  ·  ARK: Survival Ascended  ·  1.836 Zuschauer",
+    "desc": "Vorbereitung Ark Villa  !Gönrgy !Gportal !Nyfter #Werbung",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_gtimetv-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/gtimetv"
+   },
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "KDRkitten",
+    "meta": "LIVE  ·  Just Chatting  ·  1.666 Zuschauer",
+    "desc": "GUTEN MORGEN, MERRY CRIMIS I 12er  l !liebesleben !pmm #werbung",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdrkitten-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/kdrkitten"
+   },
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "Rumathra",
+    "meta": "LIVE  ·  Path of Exile 2  ·  1.657 Zuschauer",
+    "desc": "[DROPS]🤝 RIESEN POE2 LAN  🤝 DADDLEZEMBER 🤝 DICKE CONTENT🤝 ZOCKUNG 🤝 #Werbung",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_rumathra-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/rumathra"
+   },
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "jessirocks",
+    "meta": "LIVE  ·  Path of Exile 2  ·  1.515 Zuschauer",
+    "desc": "[!DROPS] Wir starten in die LOOTWEEK !poe2 !meta !level #werbung",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_jessirocks-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/jessirocks"
+   },
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "AresLPs",
+    "meta": "LIVE  ·  Path of Exile 2  ·  1.394 Zuschauer",
+    "desc": "✅Drops[on]✅|🎁2 SUBS = PET🎁|✨POE2 FULL 1.0 RELEASE - FREE TO PLAY!✨Noch nicht gezockt? SO EIN GUTES GAME!✨💲!holzkern !emma !prepmymeal💲",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_areslps-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/areslps"
+   },
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "Karni",
+    "meta": "LIVE  ·  League of Legends  ·  1.345 Zuschauer",
+    "desc": "PEDES VOLUNT | !prep !acer !uwu !bluebrixx !emma !grover",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_karni-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/karni"
+   },
+   {
+    "label": "Gerade beliebt auf Twitch",
+    "title": "Dhalucard",
+    "meta": "LIVE  ·  Path of Exile 2  ·  1.318 Zuschauer",
+    "desc": "[GER 18+] Wir spielen PATH OF EXILE 2 und brauchen Hilfe :D [!PoE2 #Werbung]",
+    "images": [
+     "https://static-cdn.jtvnw.net/previews-ttv/live_user_dhalucard-1280x720.jpg?t=202612121100"
+    ],
+    "link": "https://www.twitch.tv/dhalucard"
+   }
+  ]
+ },
+ "youtube_channels": [
+  {
+   "query": "Beam in Serie",
+   "id": "UC8kho6CFD2eKqY1XqO5RD5A",
+   "name": "Beam in Serie"
+  },
+  {
+   "query": "Die Crew",
+   "id": "UCSfMSePxSvUG8bGAhqzLUVw",
+   "name": "Die Crew"
+  },
+  {
+   "query": "Einsatz Amerika",
+   "id": "UCjcV8Sg9U9qESPTB-mj9y7A",
+   "name": "Einsatz Amerika"
+  },
+  {
+   "query": "Aaron Troschke",
+   "id": "UCCprsL2xVSoReeKCCnWkd7Q",
+   "name": "Aaron Troschke"
+  },
+  {
+   "query": "HandOfBlood",
+   "id": "UC9YTp5M6yYgSd6t0SeL2GQw",
+   "name": "HandOfBlood"
+  },
+  {
+   "query": "Mattin",
+   "id": "UC5iYuXSliCgk_mtUJa25eoQ",
+   "name": "Mattin"
+  },
+  {
+   "query": "@MontanaBlack",
+   "id": "UCpAMOlA_0hFXopIxMq8ar0w",
+   "name": "MontanaBlack"
+  },
+  {
+   "query": "Zarbex",
+   "id": "UCk5IRwxIo4lYyV4PzHhWxsg",
+   "name": "Zarbex"
+  },
+  {
+   "query": "MrGeil",
+   "id": "UCEMOfc4WSYvEfAXelBiJyEQ",
+   "name": "MrGeil"
+  },
+  {
+   "query": "Richtiger Kevin",
+   "id": "UCo6utge9KpJI61gXe7ngUJQ",
+   "name": "Richtiger Kevin"
+  },
+  {
+   "query": "SurvivalMattin",
+   "id": "UCyQAraT4FYcXgnUTLOj796Q",
+   "name": "SurvivalMattin"
+  },
+  {
+   "query": "ZarbexLive",
+   "id": "UCqUkIkT0NvKxRQP-5_CMR3Q",
+   "name": "ZarbexLive"
+  }
+ ],
+ "hsv": [
+  {
+   "utc": "2026-12-19T14:30:00Z",
+   "opp": "SV 07 Elversberg",
+   "home": false,
+   "league": "1. Fußball-Bundesliga 2026/2027",
+   "id": 83281
+  },
+  {
+   "utc": "2027-01-10T16:30:00Z",
+   "opp": "Bayer 04 Leverkusen",
+   "home": true,
+   "league": "1. Fußball-Bundesliga 2026/2027",
+   "id": 83287
+  },
+  {
+   "utc": "2027-01-13T19:30:00Z",
+   "opp": "SC Freiburg",
+   "home": false,
+   "league": "1. Fußball-Bundesliga 2026/2027",
+   "id": 83293
+  },
+  {
+   "utc": "2027-01-16T14:30:00Z",
+   "opp": "FC Augsburg",
+   "home": true,
+   "league": "1. Fußball-Bundesliga 2026/2027",
+   "id": 83306
+  }
+ ]
+}
